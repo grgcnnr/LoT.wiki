@@ -45,7 +45,7 @@ The e-cargo bike, thermal imaging cameras, and other sustainability-focused item
 A family borrowing a sander, a tent, and a pressure washer over the course of a year could save hundreds of dollars compared to hiring or buying. The LoT makes those savings available to anyone.
 
 **Low-cost service model**
-Because the LoT is volunteer-operated, the cost of delivering the service is a fraction of what a commercial equivalent would cost. Grant funding goes a long way.
+Because the LoT is volunteer-operated (probably), the cost of delivering the service is a fraction of what a commercial equivalent would cost. Grant funding goes a long way. The LoT would operate on a koha model to lower barriers to entry, either per-item or an annual membership model.
 
 **Supporting local resilience**
 Community services that reduce financial pressure on households — particularly lower-income households — contribute to broader economic resilience in the region.
@@ -57,10 +57,9 @@ Community services that reduce financial pressure on households — particularly
 | Funder | Relevant priorities |
 |---|---|
 | **Nelson City Council** | Community wellbeing, waste minimisation, sustainability, community empowerment |
-| **Tasman District Council** | Community development, environmental outcomes, resilient communities |
 | **Nelson Marlborough Community Trust** | Strong communities, environmental sustainability, access and inclusion |
 | **Pub Charity / Lion Foundation** | Community benefit, recreation, wellbeing |
-| **Local businesses (Bunnings, Mitre10)** | Community goodwill, brand alignment with DIY/home improvement, staff engagement |
+| **Local businesses (Bunnings, Mitre10)** | Community goodwill, brand alignment with DIY/home improvement, staff engagement, drives materials sales |
 
 ---
 
