@@ -8,9 +8,9 @@ Welcome to the planning wiki for the **Library of Things (LoT)** — a proposed 
 
 ## What is the Library of Things?
 
-The Library of Things is a community empowerment project that lets people borrow tools and equipment at low cost — from power tools and camping gear to sustainability equipment and garden tools. Instead of buying something you'll use twice, you borrow it, use it, and return it.
+The Library of Things is exactly what it sounds like: A library that lets people borrow tools and equipment at low cost — from power tools and camping gear to party equipment and garden tools. Instead of buying something you'll use twice, you borrow it, use it, and return it.
 
-The LoT will be volunteer-operated, overseen by a small steering group and a part-time paid coordinator, and funded through a mix of grants, sponsorship, and community donations.
+The LoT will be volunteer-operated, overseen by a small steering group, and funded through a mix of grants, sponsorship, and community donations.
 
 ---
 
