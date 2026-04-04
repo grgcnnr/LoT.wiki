@@ -4,17 +4,17 @@
 
 The Library of Things is a community empowerment project providing access to tools and equipment at low cost to Nelson Tasman residents. Modelled on successful lending libraries operating in New Zealand, the UK, Europe, and beyond, it offers a practical, community-owned alternative to buying items that most people need only occasionally.
 
-A central facility — open regular hours each week — will hold a curated inventory of things that residents can borrow, use, and return. Over time, there may be potential for a network of branches across the Nelson Tasman region.
+A central facility — open regular hours each week — will hold a curated inventory of things that residents can borrow, use, and return. 
 
+As well as lending items out. The library will act as a space where people can gain skills and attend workshops, use specialized tools, and act a "third space" where community members can interact and share knowledge.
 ---
 
 ## The Problem We're Solving
 
-Most households occasionally need a power tool, a piece of camping equipment, or a specialist piece of kit — but not often enough to justify owning it. The typical response is to either buy something cheap that won't last, pay for a hire service, or simply go without.
+Most households occasionally need a power tool, a piece of camping equipment, or a gazebo and set of dinnerware for a large crowd — but not often enough to justify owning it. The typical response is to either buy something cheap that won't last, pay for a hire service, or simply go without. In a healthy and resilient community, people would borrow these items from each other, or pool resources to buy them. The library of things aims to bridge this gap.
 
-The result: money spent on items used once or twice, storage space consumed, and goods eventually discarded. Meanwhile, neighbours two streets away own the same rarely-used item.
+The end result: less money spent on items used once or twice, new skills and confidence to use them gained, fewer cheap goods discarded. 
 
-The Library of Things breaks this cycle.
 
 ---
 
@@ -23,6 +23,7 @@ The Library of Things breaks this cycle.
 The LoT will:
 
 - **Enable people to build, repair, and create** — giving residents access to tools and equipment that make things possible
+- **Increase skills and autonomy** - providing people with access to tools and the skills to use them allows them to be less dependent on service providers, more empowered to build and fix them themselves, and free up money for other uses.
 - **Reduce consumption** — fewer items need to be purchased and fewer end up in landfill
 - **Share knowledge and connect people** — the library becomes a community hub, not just a storage facility
 - **Improve equity of access** — quality tools and equipment become available to everyone regardless of income
@@ -46,11 +47,9 @@ The Library of Things is for Nelson Tasman residents — anyone who needs a tool
 
 | Value | What it means in practice |
 |---|---|
-| **Community empowerment** | Decisions are made by and for the community, not imposed from outside |
 | **Sustainability** | We reduce waste, extend the life of goods, and support a circular economy |
 | **Equity** | Access to tools and resources should not depend on income |
-| **Sharing** | We believe sharing is better than everyone owning the same thing |
-| **Connection** | The LoT is a place for people to meet, learn, and help each other |
+| **Connection & Resilience** | The LoT is a place for people to meet, learn, and help each other; strengthening community connections and networks |
 
 ---
 
@@ -59,7 +58,7 @@ The Library of Things is for Nelson Tasman residents — anyone who needs a tool
 The Library of Things is:
 - **Volunteer-operated** day-to-day, with a part-time paid coordinator
 - **Overseen** by a steering committee / board
-- **Funded** through grants, sponsorship, and community donations
+- **Funded** through grants, sponsorship, membership fees, and community donations
 - **Open** to all Nelson Tasman residents
 
 Nothing about fees, membership, or exact operating hours is fixed yet — these are decisions for the steering group to make. See [[Operational-Model]] and [[Revenue-Model]] for the options being considered.
