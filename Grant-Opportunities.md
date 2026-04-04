@@ -44,6 +44,28 @@ Beyond cash grants, NCC may be able to provide:
 
 ---
 
+## Rātā Foundation
+
+**Funder:** Rātā Foundation
+**Website:** [ratafoundation.org.nz](https://ratafoundation.org.nz)
+**Typical amount:** Small grants up to $20,000; larger grants also available
+**Eligibility:** Not-for-profit organisations delivering benefit in the Nelson, Tasman, Marlborough, and Canterbury regions
+**Application timing:** Check Rātā Foundation website for current rounds; freephone 0508 266 878
+
+**Fit:** Very strong — Rātā Foundation's funding priorities map directly onto the LoT's purpose:
+- **Connect** — building resilient communities and reducing isolation
+- **Sustain** — environmentally sustainable organisations and communities
+- **Participate** — removing barriers to access and participation
+- **Support** — helping individuals and whānau flourish
+
+The Nelson/Tasman region is explicitly within their funding area. The LoT's sustainability, equity, and community connection focus aligns well across multiple Rātā priorities.
+
+**Requirement:** Must be a not-for-profit organisation — charitable registration or incorporation needed. See [[Legal-Structure-Options]].
+
+**Notes:** Rātā is one of the larger regional funders and should be a priority for the establishment funding application once the legal structure is in place. Consider applying via the small grants stream first ($20,000 or less) to establish a relationship.
+
+---
+
 ## Nelson Marlborough Community Trust
 
 **Funder:** Nelson Marlborough Community Trust (NMCT)

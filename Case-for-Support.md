@@ -57,6 +57,7 @@ Community services that reduce financial pressure on households — particularly
 | Funder | Relevant priorities |
 |---|---|
 | **Nelson City Council** | Community wellbeing, waste minimisation, sustainability, community empowerment |
+| **Rātā Foundation** | "Connect" (resilient communities), "Sustain" (environmental sustainability), "Participate" (removing barriers to access); covers Nelson/Tasman region |
 | **Nelson Marlborough Community Trust** | Strong communities, environmental sustainability, access and inclusion |
 | **Pub Charity / Lion Foundation** | Community benefit, recreation, wellbeing |
 | **Local businesses (Bunnings, Mitre10)** | Community goodwill, brand alignment with DIY/home improvement, staff engagement, drives materials sales |
