@@ -39,7 +39,7 @@ Members are drawn from the Nelson Tasman community, potentially elected. Emphasi
 Members are selected for the skills they bring (legal, financial, operational, communications, community engagement). Emphasises capability over representation.
 
 **Option C — Partner organisations**
-Seats are allocated to key partner organisations (e.g. NEC, Menzshed, Bike Hub, NTCF, NCC). Emphasises buy-in from existing networks.
+Seats are allocated to key partner organisations (e.g. NEC, Menzshed, Bike Hub, NTCF (Nelson Tasman Climate Forum), NCC). Emphasises buy-in from existing networks.
 
 **Option D — Hybrid**
 A mix of skills-based members and partner organisation representatives. Most common in practice.

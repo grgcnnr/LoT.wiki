@@ -23,7 +23,7 @@ This page tracks current actions, who is responsible, and their status. It is a 
 | **Partnerships** | Visit Mitre10 to discuss sponsorship/partnership | Pending |
 | **Partnerships** | Engage Menzshed Nelson | Pending |
 | **Partnerships** | Engage Bike Hub Nelson | Pending |
-| **Partnerships** | Engage NTCF | Pending |
+| **Partnerships** | Engage NTCF (Nelson Tasman Climate Forum) | Pending |
 
 ---
 

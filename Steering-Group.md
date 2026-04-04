@@ -62,7 +62,7 @@ The following organisations are being approached as potential partners and/or st
 | Nelson Environment Centre (NEC) | Being explored as potential umbrella organisation |
 | Menzshed Nelson | To be engaged |
 | Bike Hub Nelson | To be engaged |
-| NTCF | To be engaged |
+| NTCF (Nelson Tasman Climate Forum) | To be engaged |
 | Nelson City Council / NCC Library | Discussions in progress |
 | MakeShift Space | Contact identified (Anne Rush) |
 

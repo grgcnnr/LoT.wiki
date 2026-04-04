@@ -57,7 +57,7 @@ A well-run social media presence can generate significant community interest, do
 Local hardware stores and trade businesses have a genuine alignment with the LoT. Early sponsorship conversations (Bunnings, Mitre10) could yield both cash and item donations.
 
 **Connecting with like-minded organisations**
-Menzshed, Bike Hub, NEC, and NTCF all have overlapping audiences and shared values. Collaboration could reduce costs, expand reach, and strengthen grant applications.
+Menzshed, Bike Hub, NEC, and NTCF (Nelson Tasman Climate Forum) all have overlapping audiences and shared values. Collaboration could reduce costs, expand reach, and strengthen grant applications.
 
 **New Nelson library development**
 The proposed new Nelson library/civic centre hub creates a potential opportunity to incorporate a Library of Things into the design or co-locate nearby.
