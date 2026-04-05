@@ -43,10 +43,10 @@ The Library of Things is for Nelson Tasman residents — anyone who needs a tool
 
 ## Our Values
 
-| Value | What it means in practice |
-|---|---|
-| **Sustainability** | We reduce waste, extend the life of goods, and support a circular economy |
-| **Equity** | Access to tools and resources should not depend on income |
+| Value                       | What it means in practice                                                                                           |
+|-----------------------------|---------------------------------------------------------------------------------------------------------------------|
+| **Sustainability**          | We reduce waste, extend the life of goods, and support a circular economy                                           |
+| **Equity**                  | Access to tools and resources should not depend on income                                                           |
 | **Connection & Resilience** | The LoT is a place for people to meet, learn, and help each other; strengthening community connections and networks |
 
 ---

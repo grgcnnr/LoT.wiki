@@ -1,7 +1,3 @@
-## Library of Things
-### Nelson Tasman
-
----
 
 **Overview & Vision**
 * [[Home]]
@@ -30,4 +26,4 @@
 * [[Steering-Group]]
 
 ---
-*This is a living document. Content is provisional and subject to change.*
+*This is a living document. Content is subject to change.*
