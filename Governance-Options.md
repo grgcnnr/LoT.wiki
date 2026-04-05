@@ -110,7 +110,7 @@ The following organisations have been identified as potential governance or oper
 | **Nelson Environment Centre (NEC)** | Potential umbrella organisation; governance partner; shared values |
 | **Menzshed Nelson** | Volunteer pool; repair and maintenance support; community connection |
 | **Bike Hub Nelson** | Collaboration on cycling/sustainability items; shared audience |
-| **NTCF** | Community network connections; potential steering group representation |
+| **NTCF (Nelson Tasman Climate Forum)** | Community network connections; potential steering group representation. NTCF run repair cafes — an excellent fit for co-locating or partnering on item repair and maintenance |
 | **MakeShift Space** | Potential co-location; shared community economy ethos |
 | **Nelson City Council** | Space, letters of support, grant funding, potential library partnership |
 
