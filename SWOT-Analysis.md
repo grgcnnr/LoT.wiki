@@ -30,7 +30,7 @@ The LoT directly supports sustainability goals — reduced consumption, repair c
 The LoT requires a sizable upfront investment to get off the ground — equipment, space fit-out, and operating costs. None of this is funded yet.
 
 **No legal entity**
-Without an incorporated society or charitable trust in place, the LoT cannot apply for most significant grants or formally employ a coordinator. Establishing this takes time.
+Without an incorporated society or charitable trust in place, the LoT cannot apply for most significant grants or formally employ a Librarian. Establishing this takes time.
 
 **Small founding group**
 The project currently rests on a small number of people. Building a broader steering group and volunteer base is essential before launch.
@@ -77,7 +77,7 @@ Hardware retailers (Bunnings, Mitre10) may perceive the LoT as competition. The 
 A small number of members who do not return items or damage them is a predictable challenge for any lending library. This needs to be addressed through clear policies, a damage deposit system, and a member agreement. See [[Governance-Options]].
 
 **Volunteer fatigue**
-Volunteer-run organisations are vulnerable to burnout if a small number of people carry too much of the load. Building a broad volunteer base and strong coordinator support is essential.
+Volunteer-run organisations are vulnerable to burnout if a small number of people carry too much of the load. Building a broad volunteer base and strong Librarian support is essential.
 
 **Difficulty securing affordable space**
 Suitable space in Nelson city centre may be expensive or hard to find. This is one of the most significant risks to the project — a high-rent location could make the financial model unviable.

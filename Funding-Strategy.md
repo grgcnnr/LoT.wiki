@@ -24,7 +24,7 @@ This includes:
 Annual operating costs to keep the library running.
 
 This includes:
-- Part-time coordinator salary (the largest ongoing cost)
+- Part-time Librarian salary (the largest ongoing cost)
 - Rent / space costs
 - IT system subscription
 - Insurance (annual)
@@ -61,7 +61,7 @@ The recommended funding sequence is:
 
 2. **Letters of support (early)** — Seek letters of support from NCC, partner organisations, and community groups. These strengthen subsequent grant applications significantly.
 
-3. **Establishment grant (once steering group formed)** — Apply for larger grants to fund the fit-out, initial inventory, and first year of coordinator salary once the legal structure is in place and the concept is validated.
+3. **Establishment grant (once steering group formed)** — Apply for larger grants to fund the fit-out, initial inventory, and first year of Librarian salary once the legal structure is in place and the concept is validated.
 
 4. **Ongoing funding strategy (Year 1+)** — Develop a sustainable mix of earned revenue, ongoing grants, and sponsorship.
 

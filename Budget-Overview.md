@@ -35,7 +35,7 @@ These are the ongoing costs to keep the library running each year.
 
 | Item | Indicative range | Notes |
 |---|---|---|
-| **Coordinator salary** (part-time) | $25,000 – $45,000 | 10–20 hours/week at NZ community sector rates; the largest single cost |
+| **Librarian salary** (part-time) | $25,000 – $45,000 | 10–20 hours/week at NZ community sector rates; the largest single cost |
 | **Rent / space costs** | $0 – $20,000 | Could be nil if space is donated; commercial rent is a significant cost driver |
 | **IT / booking system subscription** | $500 – $2,000 | Depending on platform and tier |
 | **Insurance (annual)** | $1,000 – $3,000 | |
@@ -43,7 +43,7 @@ These are the ongoing costs to keep the library running each year.
 | **Administration** | $500 – $2,000 | Accounting, printing, consumables |
 | **Total annual estimate** | **$28,000 – $77,000** | |
 
-**The coordinator salary and rent are the two critical variables.** An arrangement where space is provided at no cost (or low cost) by NCC or a partner organisation significantly reduces the funding required.
+**The Librarian salary and rent are the two critical variables.** An arrangement where space is provided at no cost (or low cost) by NCC or a partner organisation significantly reduces the funding required.
 
 ---
 

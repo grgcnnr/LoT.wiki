@@ -1,4 +1,4 @@
-This page outlines how the Library of Things could be governed and managed day-to-day. Governance structures will depend partly on the legal structure chosen (see [[Legal-Structure-Options]]), but the core model — a steering committee overseeing a volunteer operation with a part-time paid coordinator — applies across all options.
+This page outlines how the Library of Things could be governed and managed day-to-day. Governance structures will depend partly on the legal structure chosen (see [[Legal-Structure-Options]]), but the core model — a steering committee overseeing a volunteer operation with a Librarian — applies across all options.
 
 **Nothing is decided yet.** This page presents options and considerations for the steering group to discuss.
 
@@ -12,15 +12,15 @@ Regardless of legal structure, the LoT is expected to operate broadly like this:
 Steering Committee / Board
         │
         ▼
-Part-time Paid Coordinator
+Librarian
         │
         ▼
     Volunteers
 ```
 
 - The **steering committee / board** sets direction, approves budgets, and holds the organisation accountable
-- The **coordinator** manages day-to-day operations and reports to the committee
-- **Volunteers** run the library week to week under the coordinator's guidance
+- The **Librarian** manages day-to-day operations and reports to the committee
+- **Volunteers** run the library week to week under the Librarian's guidance
 
 ---
 
@@ -48,7 +48,7 @@ Typically 5–9 members for an organisation of this scale. Smaller than 5 makes 
 ### Responsibilities
 - Setting strategic direction and priorities
 - Approving the annual budget and monitoring financial performance
-- Employing and supporting the coordinator
+- Employing and supporting the Librarian
 - Managing risk and legal compliance
 - Approving policies (borrowing terms, volunteer code of conduct, health & safety, etc.)
 - Representing the LoT to funders and the community
@@ -58,9 +58,9 @@ Monthly or bi-monthly meetings are typical for a community organisation at this 
 
 ---
 
-## The Coordinator Role
+## The Librarian Role
 
-A part-time paid coordinator is essential to the LoT's success. Volunteers can run the library day-to-day, but someone needs to be responsible for holding it all together.
+A Librarian is essential to the LoT's success. Volunteers can run the library day-to-day, but someone needs to be responsible for holding it all together.
 
 **Key responsibilities:**
 - Managing the volunteer roster and ensuring coverage
@@ -73,7 +73,7 @@ A part-time paid coordinator is essential to the LoT's success. Volunteers can r
 
 **Hours:** Part-time — likely 10–20 hours per week depending on the scale of operations. To be confirmed once budget is clearer. See [[Budget-Overview]].
 
-**Funding:** The coordinator salary is a key budget item and will be central to grant applications.
+**Funding:** The Librarian salary is a key budget item and will be central to grant applications.
 
 ---
 
