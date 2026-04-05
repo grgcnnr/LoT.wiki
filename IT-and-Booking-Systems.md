@@ -42,6 +42,31 @@ the operating budget.
 **Considerations:** US-based platform; support and currency/payment handling in a NZ context needs to be confirmed.
 
 
+### LibCal (Springshare)
+
+**Website:** [springshare.com/libcal/library-of-things-lending](https://www.springshare.com/libcal/library-of-things-lending)
+
+LibCal is a library management platform by Springshare used by public and academic libraries worldwide. It includes a dedicated **Lending Hub** module specifically designed for Library of Things collections — making it one of the most feature-complete options available.
+
+**Key features:**
+- Virtual catalogue with category and location organisation
+- Shopping cart checkout for borrowing multiple items at once
+- Customisable booking rules (loan duration, reservation windows)
+- Staff approval workflow for loan requests
+- Overdues, fines, and damage tracking via staff notes
+- Barcode support for item lookup
+- Downloadable manuals/instructions per item
+- Multi-location support
+- Mobile-first responsive design
+
+**Pricing:** Custom quote — contact Springshare directly. Based on publicly available contract data, institutional pricing is typically in the range of $1,000–$3,000+ NZD per year. There is no free tier and no transparent public pricing.
+
+**Considerations:** LibCal is designed for established public and academic libraries with existing infrastructure and IT budgets. It is likely **too expensive and too enterprise-focused** for a startup community LoT. However, it becomes relevant in two scenarios:
+- If the LoT develops a formal partnership with NCC Library, which may already hold a Springshare licence
+- If the LoT scales significantly and needs a more institutional-grade system
+
+---
+
 ### Lend Engine
 
 **Website:** [lend-engine.com](https://www.lend-engine.com/)
@@ -97,18 +122,19 @@ LibreBooking is an open-source resource scheduling system. It is not designed sp
 
 ## Comparison
 
-| Feature                       | MyTurn         | Lend Engine           | LibreBooking              |
-|-------------------------------|----------------|-----------------------|---------------------------|
-| **Purpose-built for LoT**     | Yes            | Yes                   | No (resource scheduling)  |
-| **Member-facing catalogue**   | Yes            | Yes                   | No                        |
-| **Admin/volunteer interface** | Yes            | Yes                   | Yes                       |
-| **Payment processing**        | Yes            | Yes                   | No                        |
-| **Member history & tracking** | Yes            | Yes                   | No                        |
-| **NZ payment support**        | To confirm     | To confirm            | N/A                       |
-| **Free tier / open source**   | No             | Yes (up to 100 items) | Yes (self-hosted)         |
-| **Pricing model**             | Subscription   | Subscription (SaaS)   | Free + hosting costs      |
-| **Technical skill required**  | Low            | Low                   | High                      |
-| **Used by similar orgs**      | Yes (US-heavy) | Yes (UK/international)| Not known                 |
+| Feature                       | MyTurn         | Lend Engine           | LibCal               | LibreBooking              |
+|-------------------------------|----------------|-----------------------|----------------------|---------------------------|
+| **Purpose-built for LoT**     | Yes            | Yes                   | Yes                  | No (resource scheduling)  |
+| **Member-facing catalogue**   | Yes            | Yes                   | Yes                  | No                        |
+| **Admin/volunteer interface** | Yes            | Yes                   | Yes                  | Yes                       |
+| **Payment processing**        | Yes            | Yes                   | Yes                  | No                        |
+| **Member history & tracking** | Yes            | Yes                   | Yes                  | No                        |
+| **NZ payment support**        | To confirm     | To confirm            | To confirm           | N/A                       |
+| **Free tier / open source**   | No             | Yes (up to 100 items) | No                   | Yes (self-hosted)         |
+| **Pricing model**             | Subscription   | Subscription (SaaS)   | Custom quote (~$1k+) | Free + hosting costs      |
+| **Technical skill required**  | Low            | Low                   | Low                  | High                      |
+| **Suited to startup LoT**     | Yes            | Yes                   | No (institutional)   | With tech volunteer       |
+| **Used by similar orgs**      | Yes (US-heavy) | Yes (UK/international)| Yes (public libraries)| Not known                |
 
 ---
 
