@@ -1,4 +1,3 @@
-# Resources and Links
 
 A collection of background reading, reference organisations, and useful links for the Library of Things project.
 
