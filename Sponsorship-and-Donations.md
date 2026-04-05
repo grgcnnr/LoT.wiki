@@ -1,7 +1,4 @@
-# Sponsorship and Donations
-
-Beyond grants, the Library of Things can be supported through business sponsorship, item donations, and in-kind contributions. This page outlines the approach to each.
-
+Beyond grants, the Library of Things can be supported through business sponsorship, item donations, and in-kind contributions.
 ---
 
 ## Business Sponsorship
@@ -21,6 +18,7 @@ A common question is whether a tool library competes with retailers. The evidenc
 
 - People who borrow a tool and discover they use it regularly are more likely to buy their own
 - The LoT introduces people to tools and equipment they didn't know existed — and creates new customers
+- The LoT allows people to "try before they buy" and gives them the skills and confidence with the items making them more likely to purchase when ready
 - Most LoT members are not the kind of customer who would have bought the item anyway — they're people who needed it once or twice and wouldn't have purchased it
 
 **Recommended approach:** Visit Bunnings and Mitre10 early in the process, frame the conversation as a partnership opportunity, and come prepared with this case. See [[Action-Plan]].
@@ -29,9 +27,9 @@ A common question is whether a tool library competes with retailers. The evidenc
 
 | Business | Potential support | Notes |
 |---|---|---|
-| **Bunnings Warehouse** | Cash sponsorship, item donations, in-kind support | Visit to discuss partnership pending |
-| **Mitre10** | Cash sponsorship, item donations, in-kind support | Visit to discuss partnership pending |
-| **Local trade businesses** | Item donations, sponsorship | Electricians, plumbers, builders with surplus equipment |
+| **Bunnings Warehouse** | Cash sponsorship, item donations, in-kind support, DIY workshops | Visit to discuss partnership pending |
+| **Mitre10** | Cash sponsorship, item donations, in-kind support, DIY workshops | Visit to discuss partnership pending |
+| **Local trade businesses** | Item donations, sponsorship, Public sessions on how to basic tasks to build brand awareness | Electricians, plumbers, builders with surplus equipment |
 | **Property management companies** | Item donations (surplus tools), promotion to tenants | Tenants are a key LoT demographic |
 | **Local service clubs** | Cash sponsorship, volunteer hours | Rotary, Lions, etc. |
 
