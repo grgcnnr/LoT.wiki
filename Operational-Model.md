@@ -42,7 +42,7 @@ Funding for the coordinator role is a key requirement and will be built into gra
 
 ## Location
 
-A central facility with adequate space for shelving and storage. Options being explored include space in or near the Nelson City Council library, and the MakeShift Space (Anne Rush). Lockers for self-service after-hours pickup is also a possibility worth exploring.
+A central facility with adequate space for shelving and storage. Options being explored include space in or near the Nelson City Council library, and the Make/Shift Spaces (Anne Rush). Lockers for self-service after-hours pickup is also a possibility worth exploring.
 
 Over time there may be potential for a network of branch locations across the Nelson Tasman region, but the initial focus is on establishing a single viable location.
 

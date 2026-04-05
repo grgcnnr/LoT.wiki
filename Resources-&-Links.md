@@ -89,10 +89,10 @@ Regional funder covering Nelson, Tasman, and Marlborough — Environment Fund an
 [topsouthfoundation.org.nz](https://www.topsouthfoundation.org.nz)
 
 **Pub Charity**
-[pubcharity.org.nz](https://www.pubcharity.org.nz)
+[pubcharitylimited.org.nz](https://www.pubcharitylimited.org.nz)
 
 **Lion Foundation**
-[lionfoundation.org.nz](https://www.lionfoundation.org.nz)
+[lionfoundation.nz](https://lionfoundation.nz)
 
 See [[Grant-Opportunities]] for a full breakdown of funding sources.
 
@@ -102,10 +102,11 @@ See [[Grant-Opportunities]] for a full breakdown of funding sources.
 
 | Organisation | Website / Contact |
 |---|---|
-| Nelson Environment Centre (NEC) | To be confirmed |
-| Menzshed Nelson | To be confirmed |
-| Bike Hub Nelson | To be confirmed |
-| MakeShift Space | Contact: Anne Rush |
+| Nelson Environment Centre (NEC) | [nec.org.nz](https://www.nec.org.nz) |
+| Menzshed Nelson / Whakatū | [menzshed-nelson.org.nz](https://www.menzshed-nelson.org.nz) |
+| Bike Hub Nelson | [bikehubnelson.org](http://www.bikehubnelson.org) |
+| NTCF (Nelson Tasman Climate Forum) | [nelsontasmanclimateforum.nz](https://www.nelsontasmanclimateforum.nz) |
+| Make/Shift Spaces | [makeshiftspaces.nz](https://makeshiftspaces.nz) — Contact: Anne Rush |
 
 ---
 

@@ -19,7 +19,7 @@ The LoT is a community initiative — it responds to a genuine community need an
 Tools and equipment become especially important when people are doing repairs, building resilience, or coping with difficult circumstances. The LoT provides access regardless of income.
 
 **Strong network of potential partners**
-Menzshed, Bike Hub, NEC, MakeShift Space, and NCC Library are all potential allies — they share values, audience, and in some cases, could provide space and volunteers.
+Menzshed, Bike Hub, NEC, Make/Shift Spaces, and NCC Library are all potential allies — they share values, audience, and in some cases, could provide space and volunteers.
 
 **Sustainability alignment**
 The LoT directly supports sustainability goals — reduced consumption, repair culture, circular economy. This aligns with NCC and TDC priorities and is increasingly important to funders.

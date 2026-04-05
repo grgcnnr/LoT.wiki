@@ -95,7 +95,7 @@ In-kind contributions are real funding — they reduce what needs to be covered 
 
 | Type of in-kind support | Potential sources |
 |---|---|
-| **Space** (free or subsidised) | NCC library, MakeShift Space (Anne Rush), partner organisations |
+| **Space** (free or subsidised) | NCC library, Make/Shift Spaces (Anne Rush), partner organisations |
 | **Legal advice** | Community law centres, pro bono from law firms |
 | **Accounting** | Volunteer accountants, pro bono from accounting firms |
 | **IT support** | Tech volunteers, student projects |

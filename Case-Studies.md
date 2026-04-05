@@ -74,7 +74,7 @@ Members pay a small fee to join and can borrow items during opening hours. The l
 **What they offer:** Tools, household items, sporting goods, garden equipment.
 
 **Notable:**
-- The hub model — co-locating the LoT with a repair café, skill-sharing space, and other services — is an interesting model to consider for Nelson Tasman, particularly given the Menzshed, Bike Hub, and MakeShift Space connections already identified.
+- The hub model — co-locating the LoT with a repair café, skill-sharing space, and other services — is an interesting model to consider for Nelson Tasman, particularly given the Menzshed, Bike Hub, and Make/Shift Spaces connections already identified.
 - Strong community and volunteer culture.
 
 ---

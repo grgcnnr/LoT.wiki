@@ -12,7 +12,7 @@ This page tracks current actions, who is responsible, and their status. It is a 
 |---|---|---|
 | **Steering Group** | Identify and talk to potential steering group members | In progress |
 | **Research** | Talk to similar/related organisations | NCC library contacted; London Library of Things emailed; Hamilton City Libraries emailed; rethinkwaste@ncc.govt.nz emailed |
-| **Space** | Identify suitable location options | NCC library space (in or adjacent) being explored; Anne Rush (MakeShift Space) identified as contact |
+| **Space** | Identify suitable location options | NCC library space (in or adjacent) being explored; Anne Rush (Make/Shift Spaces) identified as contact |
 | **Funding** | Develop funding and donations strategy | Pending — to be progressed once steering group formed |
 | **Funding** | Apply for NCC Community Investment Fund small grant | Pending — contact: Chris Pugh (NCC) |
 | **Funding** | Seek NCC Library letter of support | Pending |
@@ -42,7 +42,7 @@ Once the steering group is formed, the recommended next priorities are:
 
 1. **Decide on legal structure** — umbrella org vs. incorporated society vs. charitable trust (see [[Legal-Structure-Options]])
 2. **Apply for a small feasibility grant** — NCC Community Investment Fund is the recommended first application
-3. **Confirm space options** — visit NCC Library and MakeShift Space; get indicative costings
+3. **Confirm space options** — visit NCC Library and Make/Shift Spaces; get indicative costings
 4. **Develop a budget** — use indicative figures in [[Budget-Overview]] as a starting point; refine with actual quotes
 5. **Develop a sponsorship proposal** — for Bunnings, Mitre10, and other local businesses
 6. **Build the volunteer base** — begin recruiting and engaging potential volunteers
@@ -55,7 +55,7 @@ Once the steering group is formed, the recommended next priorities are:
 |---|---|---|---|
 | Bevan Woodward | Better World NZ | Project initiator | bevan@betterworldnz.com / 021 122 6040 |
 | Chris Pugh | Nelson City Council | NCC grants contact | TBC |
-| Anne Rush | MakeShift Space | Potential space | TBC |
+| Anne Rush | Make/Shift Spaces | Potential space | TBC |
 | *TBC* | Nelson Environment Centre | Potential umbrella org | TBC |
 
 ---

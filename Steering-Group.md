@@ -64,7 +64,7 @@ The following organisations are being approached as potential partners and/or st
 | Bike Hub Nelson | To be engaged |
 | NTCF (Nelson Tasman Climate Forum) | To be engaged |
 | Nelson City Council / NCC Library | Discussions in progress |
-| MakeShift Space | Contact identified (Anne Rush) |
+| Make/Shift Spaces | Contact identified (Anne Rush) — [makeshiftspaces.nz](https://makeshiftspaces.nz) |
 
 ---
 

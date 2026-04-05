@@ -87,7 +87,7 @@ The Nelson/Tasman region is explicitly within their funding area. The LoT's sust
 ## Pub Charity
 
 **Funder:** Pub Charity Limited
-**Website:** [pubcharity.org.nz](https://www.pubcharity.org.nz)
+**Website:** [pubcharitylimited.org.nz](https://www.pubcharitylimited.org.nz)
 **Typical amount:** Up to $25,000 for community projects
 **Eligibility:** Charitable organisations in NZ
 **Application timing:** Rolling applications
@@ -101,7 +101,7 @@ The Nelson/Tasman region is explicitly within their funding area. The LoT's sust
 ## Lion Foundation
 
 **Funder:** The Lion Foundation
-**Website:** [lionfoundation.org.nz](https://www.lionfoundation.org.nz)
+**Website:** [lionfoundation.nz](https://lionfoundation.nz)
 **Typical amount:** Varies — up to $50,000 for significant community projects
 **Eligibility:** Charitable organisations in NZ
 **Application timing:** Rolling applications
