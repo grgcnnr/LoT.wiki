@@ -1,5 +1,3 @@
-# Library of Things — Nelson Tasman
-
 Welcome to the planning wiki for the **Library of Things (LoT)** — a proposed community lending library that gives Nelson Tasman residents access to tools and equipment they need but wouldn't normally own.
 
 > **Note:** This is a living working document in active development. Content is provisional and subject to change as the project develops and the steering group is formed.

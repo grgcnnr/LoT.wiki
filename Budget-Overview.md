@@ -1,5 +1,3 @@
-# Budget Overview
-
 This page gives funders and the steering group a sense of the financial scale of the Library of Things — not a detailed budget, but enough to show the project has been thought through. Specific figures will be developed once the space, legal structure, and operational model are confirmed.
 
 > **Note:** All figures below are indicative only. They are based on similar organisations and general estimates, not quotes or confirmed costs. This page will be updated as the project progresses.

@@ -1,5 +1,3 @@
-# Case for Support
-
 This page sets out the case for why funders, sponsors, and the community should back the Library of Things. It covers the social, environmental, and economic arguments, and notes how the project aligns with the priorities of the funding bodies we're approaching.
 
 ---

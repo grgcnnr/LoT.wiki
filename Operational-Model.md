@@ -1,5 +1,3 @@
-# Operational Model
-
 This page describes what the Library of Things looks like in practice — how members borrow items, how the library is staffed, and what broad categories of things it will hold. Specific details (exact items, opening hours, fee levels) are decisions for the steering group to make once the concept is validated and funding is secured.
 
 ---

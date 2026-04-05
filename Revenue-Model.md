@@ -1,5 +1,3 @@
-# Revenue Model
-
 This page presents the options for self-generated revenue — membership fees, borrowing fees, or a hybrid. These are presented as options for the steering group to consider, not fixed policy. The right model depends on the LoT's values, its target audience, and the funding environment.
 
 ---

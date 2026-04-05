@@ -1,5 +1,3 @@
-# Grant Opportunities
-
 This page documents the grant landscape for the Library of Things — giving the steering group a clear picture of what's available and helping demonstrate to funders that the project has done its homework.
 
 > **Note:** Grant programmes change regularly. All details should be verified directly with funders before applying. This page will be updated as research progresses.

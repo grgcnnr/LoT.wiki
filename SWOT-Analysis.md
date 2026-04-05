@@ -1,5 +1,3 @@
-# SWOT Analysis
-
 A SWOT analysis of the Library of Things project — strengths, weaknesses, opportunities, and threats. This is a working document to be refined by the steering group.
 
 ---

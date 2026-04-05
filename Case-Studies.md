@@ -1,5 +1,3 @@
-# Case Studies
-
 This page documents similar lending library and tool share programmes operating in New Zealand and internationally. It serves two purposes: giving the steering group research to draw on when making decisions, and demonstrating to funders that this model is proven and replicable.
 
 > **Note:** This page will be expanded as more research is gathered. Contributions welcome.

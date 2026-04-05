@@ -1,5 +1,3 @@
-# Vision and Purpose
-
 ## What is the Library of Things?
 
 The Library of Things is a community empowerment project providing access to tools and equipment at low cost to Nelson Tasman residents. Modelled on successful lending libraries operating in New Zealand, the UK, Europe, and beyond, it offers a practical, community-owned alternative to buying items that most people need only occasionally.

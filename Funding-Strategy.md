@@ -1,5 +1,3 @@
-# Funding Strategy
-
 This page sets out the overall approach to funding the Library of Things — a mix of grants, sponsorship, donations, and earned revenue. The goal is a diverse funding base with no single dependency.
 
 ---

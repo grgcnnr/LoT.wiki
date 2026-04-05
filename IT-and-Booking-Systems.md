@@ -1,5 +1,3 @@
-# IT and Booking Systems
-
 The Library of Things will need a web-based system to manage item inventory, member records, bookings, and returns. This page documents the platforms being evaluated — enough for the steering group and funders to see that the technology side has been thought through, without locking in a decision prematurely.
 
 ---

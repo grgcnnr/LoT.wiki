@@ -1,5 +1,3 @@
-# Legal Structure Options
-
 One of the first decisions the steering group needs to make is what legal structure the Library of Things will operate under. This affects grant eligibility, liability, tax status, governance requirements, and how quickly the organisation can get off the ground.
 
 **Nothing is decided yet.** This page presents the options and their trade-offs to help the steering group make an informed choice.

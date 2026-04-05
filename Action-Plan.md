@@ -1,5 +1,3 @@
-# Action Plan
-
 This page tracks current actions, who is responsible, and their status. It is a living document — update it as actions are completed and new ones are added.
 
 *Last updated: July 2024 (initial version)*

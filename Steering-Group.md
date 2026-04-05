@@ -1,5 +1,3 @@
-# Steering Group
-
 This page documents who is currently involved in the Library of Things project, how the steering group is being formed, and how others can get involved.
 
 ---
