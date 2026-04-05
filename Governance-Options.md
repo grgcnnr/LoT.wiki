@@ -12,7 +12,7 @@ Regardless of legal structure, the LoT is expected to operate broadly like this:
 Steering Committee / Board
         │
         ▼
-Librarian
+    Librarian
         │
         ▼
     Volunteers

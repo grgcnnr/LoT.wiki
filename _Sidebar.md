@@ -7,7 +7,6 @@
 
 **Organisation & Governance**
 * [[IT-and-Booking-Systems]]
-* [[Legal-Structure-Options]]
 * [[Governance-Options]]
 
 **Funding**
