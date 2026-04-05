@@ -5,11 +5,8 @@
 * [[Case-for-Support]]
 * [[Case-Studies]]
 
-**How It Works**
-* [[Operational-Model]]
-* [[IT-and-Booking-Systems]]
-
 **Organisation & Governance**
+* [[IT-and-Booking-Systems]]
 * [[Legal-Structure-Options]]
 * [[Governance-Options]]
 
