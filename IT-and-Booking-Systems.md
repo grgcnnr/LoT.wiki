@@ -67,31 +67,59 @@ things in the UK and internationally, including some of the organisations in our
 **Considerations:** SaaS-only — no self-hosted or open source option. The free tier may be sufficient to get started.
 
 
+### LibreBooking
+
+**Website:** [github.com/LibreBooking/librebooking](https://github.com/LibreBooking/librebooking)
+
+LibreBooking is an open-source resource scheduling system. It is not designed specifically for lending libraries — its core purpose is scheduling access to resources (rooms, equipment, vehicles) by time slot. However, it could be adapted for LoT use by technically capable volunteers.
+
+**Key features:**
+- Multi-resource booking with waitlist management
+- Role-based access controls and quota/credit systems
+- Mobile-friendly (Bootstrap 5)
+- Docker support for straightforward self-hosted deployment
+- Free and open source (no licensing cost)
+
+**Technical requirements:** PHP 8.2+, MySQL 8.0+ or MariaDB 10.6+, web server. Requires someone with server administration skills to deploy and maintain.
+
+**Pricing:** Free — hosting costs only (a basic VPS costs ~$5–$15/month).
+
+**Limitations for LoT use:**
+- Not designed for lending libraries — no built-in member borrowing history, damage deposit handling, or item condition tracking
+- No payment processing for membership or borrowing fees
+- No member-facing catalogue experience (browse what's available)
+- Would require significant configuration or custom development to match the workflow of a purpose-built tool
+- Ongoing technical maintenance falls on volunteers
+
+**Verdict:** A viable option **only if** the LoT has a technically skilled volunteer willing to own the setup and maintenance. If that person leaves, the system becomes a liability. For most community organisations without dedicated technical capacity, a purpose-built SaaS platform (Lend Engine free tier, MyTurn) is a lower-risk choice.
+
+---
+
 ## Comparison
 
-| Feature                       | MyTurn         | Lend Engine                |
-|-------------------------------|----------------|----------------------------|
-| **Purpose-built for LoT**     | Yes            | Yes                        |
-| **Member-facing booking**     | Yes            | Yes                        |
-| **Admin/volunteer interface** | Yes            | Yes                        |
-| **Payment processing**        | Yes            | Yes                        |
-| **NZ payment support**        | To confirm     | To confirm                 |
-| **Free tier available**       | No             | Yes (up to 100 items)      |
-| **Pricing model**             | Subscription   | Subscription (SaaS only)   |
-| **Used by similar orgs**      | Yes (US-heavy) | Yes (UK/international)     |
+| Feature                       | MyTurn         | Lend Engine           | LibreBooking              |
+|-------------------------------|----------------|-----------------------|---------------------------|
+| **Purpose-built for LoT**     | Yes            | Yes                   | No (resource scheduling)  |
+| **Member-facing catalogue**   | Yes            | Yes                   | No                        |
+| **Admin/volunteer interface** | Yes            | Yes                   | Yes                       |
+| **Payment processing**        | Yes            | Yes                   | No                        |
+| **Member history & tracking** | Yes            | Yes                   | No                        |
+| **NZ payment support**        | To confirm     | To confirm            | N/A                       |
+| **Free tier / open source**   | No             | Yes (up to 100 items) | Yes (self-hosted)         |
+| **Pricing model**             | Subscription   | Subscription (SaaS)   | Free + hosting costs      |
+| **Technical skill required**  | Low            | Low                   | High                      |
+| **Used by similar orgs**      | Yes (US-heavy) | Yes (UK/international)| Not known                 |
 
-
+---
 
 ## Decision
 
 The platform decision is to be made by the steering group once the legal and funding structure is clearer. Key factors:
 
-- **Budget** — what can the LoT afford as an ongoing operating cost?
-- **Technical capacity** — does the volunteer group have anyone who can manage a self-hosted system?
-- **NZ payment processing** — both platforms need to be tested for compatibility with NZ payment providers (Stripe NZ,
-  POLi, etc.)
-- **Trial** — both platforms offer demos or trials; worth testing both before committing
+- **Budget** — Lend Engine's free tier is a practical starting point at no cost; paid tiers are low-cost as the LoT grows
+- **Technical capacity** — LibreBooking is only viable if a technically skilled volunteer commits to owning it long-term
+- **NZ payment processing** — MyTurn and Lend Engine both need to be tested for NZ payment provider compatibility (Stripe NZ, POLi, etc.)
+- **Trial** — Lend Engine offers a 30-day free trial; worth starting there before committing
 
-In the short term, a simple spreadsheet or free tool (e.g. Google Sheets + a booking form) could manage initial
-operations while the full system is evaluated.
+**Suggested starting point:** Begin on Lend Engine's free tier, evaluate it during the pilot phase, and upgrade or switch if needed once the LoT is established.
 
