@@ -1,22 +1,20 @@
 This page sets out the case for why funders, sponsors, and the community should back the Library of Things. It covers the social, environmental, and economic arguments, and notes how the project aligns with the priorities of the funding bodies we're approaching.
 
----
-
 ## The Social Case
 
-**Access regardless of income**
+### **Access regardless of income**
 Quality tools and equipment should not be the preserve of those who can afford to buy them. The LoT makes practical resources accessible to all Nelson Tasman residents — whether you're a renter without storage space, a young family on a budget, or a pensioner who needs a hand with a repair project.
 
-**Community connection**
+### Community connection
 The library is more than a storage facility. It becomes a place where people meet, share knowledge, and help each other. Volunteer-run organisations like this strengthen the social fabric of communities in ways that go beyond the direct service they provide.
 
-**Building capability**
+### Building capability
 When people have access to the right tools, they can fix things, build things, and take on projects they'd otherwise pay for or abandon. This builds practical skills and confidence across the community.
 
-**Volunteering opportunities**
+### Volunteering opportunities
 The LoT will create meaningful volunteering roles for people of all ages and backgrounds — from front-of-house to inventory management to minor repairs and maintenance.
 
----
+
 
 ## The Environmental Case
 
