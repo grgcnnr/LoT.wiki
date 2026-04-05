@@ -85,9 +85,9 @@ Free legal advice for community organisations — may be able to assist with inc
 
 ## Funding
 
-**Nelson Marlborough Community Trust**
-Major regional funder — relevant for establishment and ongoing grants.
-*(Website to be confirmed)*
+**Top of the South Community Foundation**
+Regional funder covering Nelson, Tasman, and Marlborough — Environment Fund and general community grants relevant to the LoT.
+[topsouthfoundation.org.nz](https://www.topsouthfoundation.org.nz)
 
 **Pub Charity**
 [pubcharity.org.nz](https://www.pubcharity.org.nz)

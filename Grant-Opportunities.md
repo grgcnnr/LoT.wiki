@@ -66,19 +66,21 @@ The Nelson/Tasman region is explicitly within their funding area. The LoT's sust
 
 ---
 
-## Nelson Marlborough Community Trust
+## Top of the South Community Foundation
 
-**Funder:** Nelson Marlborough Community Trust (NMCT)
-**Website:** To be confirmed
-**Typical amount:** Varies — community grants can range from a few thousand to $50,000+
-**Eligibility:** Registered charities and incorporated societies operating for community benefit in the Nelson Marlborough region
-**Application timing:** Check NMCT website for current rounds — typically multiple rounds per year
+**Funder:** Top of the South Community Foundation
+**Website:** [topsouthfoundation.org.nz](https://www.topsouthfoundation.org.nz)
+**Typical amount:** Varies by grant round — check website for current amounts
+**Eligibility:** Community and charitable organisations operating in Nelson, Tasman, and Marlborough
+**Application timing:** Multiple grant rounds per year — check website for current rounds
 
-**Fit:** Very strong — NMCT funds community wellbeing, sustainability, and access/inclusion projects. The LoT ticks all of these boxes. This is likely to be one of the most significant grant opportunities.
+**Fit:** Strong — the Foundation runs several grant streams relevant to the LoT:
+- **Environment Fund** — annual grants supporting environmental purposes; aligns with the LoT's sustainability and circular economy focus
+- **General community grants** — supports organisations making a positive difference in the Top of the South region
 
-**Requirement:** Charitable status (Charities Commission registration) is likely required. See [[Legal-Structure-Options]].
+**Requirement:** Charitable or community organisation status. See [[Legal-Structure-Options]].
 
-**Notes:** Build a relationship with NMCT before submitting a formal application. An introductory meeting to discuss the project is a good first step.
+**Notes:** The Foundation explicitly covers the Nelson Tasman region. Worth an introductory conversation before applying formally.
 
 ---
 
