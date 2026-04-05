@@ -1,24 +1,17 @@
-## What is the Library of Things?
-
-The Library of Things is a community empowerment project providing access to tools and equipment at low cost to Nelson Tasman residents. Modelled on successful lending libraries operating in New Zealand, the UK, Europe, and beyond, it offers a practical, community-owned alternative to buying items that most people need only occasionally.
+The Library of Things is a community resilience & empowerment project providing access to tools and equipment at low cost to Nelson Tasman residents. Modeled on successful lending libraries operating in New Zealand, the UK, Europe, and beyond, it offers a practical, community-owned alternative to buying items that most people need only occasionally.
 
 A central facility — open regular hours each week — will hold a curated inventory of things that residents can borrow, use, and return. 
 
-As well as lending items out. The library will act as a space where people can gain skills and attend workshops, use specialized tools, and act a "third space" where community members can interact and share knowledge.
----
+As well as lending items out. The library will act as a space where people can gain skills and attend workshops, use specialized tools, get advice on projects, and act a "third space" where community members can interact and share knowledge.
 
-## The Problem We're Solving
+
+## The Problem
 
 Most households occasionally need a power tool, a piece of camping equipment, or a gazebo and set of dinnerware for a large crowd — but not often enough to justify owning it. The typical response is to either buy something cheap that won't last, pay for a hire service, or simply go without. In a healthy and resilient community, people would borrow these items from each other, or pool resources to buy them. The library of things aims to bridge this gap.
 
-The end result: less money spent on items used once or twice, new skills and confidence to use them gained, fewer cheap goods discarded. 
+The end result: less money spent on items used once or twice, new skills and confidence to use them gained, fewer cheap goods discarded & a physical space where the above are seen as positive, constructive and normalised.
 
-
----
-
-## Why It Matters
-
-The LoT will:
+### The LoT will:
 
 - **Enable people to build, repair, and create** — giving residents access to tools and equipment that make things possible
 - **Increase skills and autonomy** - providing people with access to tools and the skills to use them allows them to be less dependent on service providers, more empowered to build and fix them themselves, and free up money for other uses.
@@ -26,11 +19,10 @@ The LoT will:
 - **Share knowledge and connect people** — the library becomes a community hub, not just a storage facility
 - **Improve equity of access** — quality tools and equipment become available to everyone regardless of income
 
----
 
-## Who It Serves
+## Target audience
 
-The Library of Things is for Nelson Tasman residents — anyone who needs a tool or piece of equipment they don't own and wouldn't need to own permanently. This includes:
+The Library of Things is _primarily_ for Nelson Tasman residents, visitors to the region are also welcome — anyone who needs a tool or piece of equipment they don't own and wouldn't need to own permanently. This includes:
 
 - Renters and first-home owners taking on DIY projects
 - People doing a one-off repair or renovation
@@ -38,26 +30,16 @@ The Library of Things is for Nelson Tasman residents — anyone who needs a tool
 - Gardeners needing seasonal or specialist equipment
 - Community groups needing event equipment
 - Anyone who wants to borrow before they buy
+- Visitors the the region who would like to kayak to Haulashore island or bike the Maitai river trails
 
----
 
 ## Our Values
 
 | Value                       | What it means in practice                                                                                           |
 |-----------------------------|---------------------------------------------------------------------------------------------------------------------|
 | **Sustainability**          | We reduce waste, extend the life of goods, and support a circular economy                                           |
-| **Equity**                  | Access to tools and resources should not depend on income                                                           |
+| **Equity & Autonomy**       | Access to tools and resources should not depend on income or prior experience                                                          |
 | **Connection & Resilience** | The LoT is a place for people to meet, learn, and help each other; strengthening community connections and networks |
 
----
 
-## The Model
-
-The Library of Things is:
-- **Volunteer-operated** day-to-day, with a part-time paid coordinator
-- **Overseen** by a steering committee / board
-- **Funded** through grants, sponsorship, membership fees, and community donations
-- **Open** to all Nelson Tasman residents
-
-Nothing about fees, membership, or exact operating hours is fixed yet — these are decisions for the steering group to make. See [[Operational-Model]] and [[Revenue-Model]] for the options being considered.
 
