@@ -56,6 +56,3 @@ Once the steering group is formed, the recommended next priorities are:
 | Anne Rush | Make/Shift Spaces | Potential space | TBC |
 | *TBC* | Nelson Environment Centre | Potential umbrella org | TBC |
 
----
-
-*See also: [[Steering-Group]] | [[Funding-Strategy]] | [[Legal-Structure-Options]] | [[SWOT-Analysis]]*

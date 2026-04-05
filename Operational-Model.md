@@ -78,6 +78,3 @@ The following operational decisions are for the steering group to make — they 
 - Condition and safety standards for donated items
 - Whether to allow self-service / after-hours pickup
 
----
-
-*See also: [[IT-and-Booking-Systems]] | [[Revenue-Model]] | [[Governance-Options]] | [[Budget-Overview]]*

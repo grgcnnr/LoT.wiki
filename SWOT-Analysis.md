@@ -88,6 +88,3 @@ If the LoT does not develop meaningful earned revenue over time, it remains vuln
 **Slow to launch**
 Delay in forming the steering group, securing funding, or finding space could mean the project loses momentum. Maintaining energy and keeping potential volunteers engaged during a long setup period is a risk.
 
----
-
-*See also: [[Action-Plan]] | [[Funding-Strategy]] | [[Governance-Options]] | [[Sponsorship-and-Donations]]*

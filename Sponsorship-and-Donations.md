@@ -105,6 +105,3 @@ In-kind contributions are real funding — they reduce what needs to be covered 
 
 In-kind contributions should be documented and valued in financial reporting — funders and the Charities Commission need to see them.
 
----
-
-*See also: [[Funding-Strategy]] | [[Grant-Opportunities]] | [[Budget-Overview]] | [[Action-Plan]]*

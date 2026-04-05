@@ -122,6 +122,3 @@ This avoids the setup cost and delay of incorporation before the concept is prov
 - Seek legal advice on incorporation options (pro bono legal support may be available through community law centres or as an in-kind donation)
 - Steering group to make a decision on structure once formed
 
----
-
-*See also: [[Governance-Options]] | [[Funding-Strategy]] | [[Action-Plan]]*

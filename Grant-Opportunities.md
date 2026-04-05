@@ -131,6 +131,3 @@ The Nelson/Tasman region is explicitly within their funding area. The LoT's sust
 5. **Show sustainability** — funders don't want to fund something indefinitely; show a path to self-sufficiency via earned revenue
 6. **Don't apply cold** — call or meet with the grants officer before submitting; ask what they're looking for
 
----
-
-*See also: [[Funding-Strategy]] | [[Sponsorship-and-Donations]] | [[Budget-Overview]] | [[Legal-Structure-Options]]*

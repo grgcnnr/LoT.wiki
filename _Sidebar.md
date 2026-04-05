@@ -28,7 +28,6 @@
 * [[SWOT-Analysis]]
 * [[Action-Plan]]
 * [[Steering-Group]]
-* [[Resources-and-Links]]
 
 ---
 *This is a living document. Content is provisional and subject to change.*

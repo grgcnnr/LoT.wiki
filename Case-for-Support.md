@@ -78,6 +78,3 @@ At this stage, we are seeking:
 
 Larger establishment funding will be sought once the steering group is in place and the concept is validated. See [[Funding-Strategy]] and [[Grant-Opportunities]] for more detail.
 
----
-
-*See also: [[Vision-and-Purpose]] | [[Case-Studies]] | [[Funding-Strategy]]*

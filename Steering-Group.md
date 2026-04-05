@@ -80,6 +80,3 @@ Phone: 021 122 6040
 
 Meeting schedule to be confirmed once the steering group is formed. This page will be updated with dates and agenda links.
 
----
-
-*See also: [[Governance-Options]] | [[Action-Plan]] | [[Vision-and-Purpose]]*

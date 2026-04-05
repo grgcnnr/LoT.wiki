@@ -128,6 +128,3 @@ The following policies will need to be drafted before the LoT opens:
 
 These can be developed once the legal structure and steering group are in place. Templates from similar organisations (Auckland Library of Tools, London Library of Things) may be useful starting points.
 
----
-
-*See also: [[Legal-Structure-Options]] | [[Operational-Model]] | [[Budget-Overview]] | [[Action-Plan]]*

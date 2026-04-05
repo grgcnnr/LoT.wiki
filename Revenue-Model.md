@@ -122,6 +122,3 @@ A **low annual membership fee** (Option B) with **concession rates** for communi
 
 A concession rate (e.g. half price) for community services card holders addresses the equity concern without removing fees entirely.
 
----
-
-*See also: [[Operational-Model]] | [[Budget-Overview]] | [[Funding-Strategy]]*

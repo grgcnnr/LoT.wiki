@@ -99,6 +99,3 @@ Before making significant funding decisions, most funders will want to see:
 
 This wiki is being built to provide exactly this evidence base.
 
----
-
-*See also: [[Grant-Opportunities]] | [[Sponsorship-and-Donations]] | [[Budget-Overview]] | [[Revenue-Model]] | [[Legal-Structure-Options]]*

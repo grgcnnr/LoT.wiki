@@ -61,6 +61,3 @@ The Library of Things is:
 
 Nothing about fees, membership, or exact operating hours is fixed yet — these are decisions for the steering group to make. See [[Operational-Model]] and [[Revenue-Model]] for the options being considered.
 
----
-
-*See also: [[Case-for-Support]] | [[Case-Studies]] | [[Operational-Model]]*

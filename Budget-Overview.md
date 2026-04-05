@@ -68,6 +68,3 @@ This underscores the importance of securing free or subsidised space and growing
 - The LoT is designed to become **increasingly self-sufficient** over time as membership grows and grants are supplemented by earned revenue
 - A **small feasibility grant** now (to validate the concept and form the steering group) enables much larger and more confident grant applications later
 
----
-
-*See also: [[Funding-Strategy]] | [[Grant-Opportunities]] | [[Revenue-Model]] | [[Sponsorship-and-Donations]]*

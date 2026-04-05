@@ -99,6 +99,3 @@ Members pay a small fee to join and can borrow items during opening hours. The l
 5. **Council partnerships are valuable** — even where the LoT is independent, a relationship with the library service or council adds credibility and may open doors to space
 6. **Impact reporting matters** — funders and the community respond well to concrete impact metrics (items borrowed, money saved, CO₂ avoided)
 
----
-
-*See also: [[Vision-and-Purpose]] | [[Operational-Model]] | [[Resources-and-Links]]*

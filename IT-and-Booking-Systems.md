@@ -80,6 +80,3 @@ The platform decision is to be made by the steering group once the legal and fun
 
 In the short term, a simple spreadsheet or free tool (e.g. Google Sheets + a booking form) could manage initial operations while the full system is evaluated.
 
----
-
-*See also: [[Operational-Model]] | [[Revenue-Model]] | [[Budget-Overview]]*
