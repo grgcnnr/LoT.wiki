@@ -1,68 +1,96 @@
-This page sets out the case for why funders, sponsors, and the community should back the Library of Things. It covers the social, environmental, and economic arguments, and notes how the project aligns with the priorities of the funding bodies we're approaching.
+This page sets out the case for why funders, sponsors, and the community should back the Library of Things. It covers
+the social, environmental, and economic arguments, and notes how the project aligns with the priorities of the funding
+bodies we're approaching.
 
 ## The Social Case
 
-### **Access regardless of income**
-Quality tools and equipment should not be the preserve of those who can afford to buy them. The LoT makes practical resources accessible to all Nelson Tasman residents — whether you're a renter without storage space, a young family on a budget, or a pensioner who needs a hand with a repair project.
+### Access regardless of income
+
+Quality tools and equipment should not be the preserve of those who can afford to buy them. The LoT makes practical
+resources accessible to all Nelson Tasman residents — whether you're a renter without storage space, a young family on a
+budget, or a pensioner who needs a hand with a repair project.
 
 ### Community connection
-The library is more than a storage facility. It becomes a place where people meet, share knowledge, and help each other. Volunteer-run organisations like this strengthen the social fabric of communities in ways that go beyond the direct service they provide.
+
+The library is more than a storage facility. It becomes a place where people meet, share knowledge, and help each other.
+Volunteer-run organisations like this strengthen the social fabric of communities in ways that go beyond the direct
+service they provide.
 
 ### Building capability
-When people have access to the right tools, they can fix things, build things, and take on projects they'd otherwise pay for or abandon. This builds practical skills and confidence across the community.
+
+When people have access to the right tools, they can fix things, build things, and take on projects they'd otherwise pay
+for or abandon. This builds practical skills and confidence across the community.
 
 ### Volunteering opportunities
-The LoT will create meaningful volunteering roles for people of all ages and backgrounds — from front-of-house to inventory management to minor repairs and maintenance.
 
-
+The LoT will create meaningful volunteering roles for people of all ages and backgrounds — from front-of-house to
+inventory management to minor repairs and maintenance.
 
 ## The Environmental Case
 
-**Reducing consumption**
-Every item borrowed is a potential item not purchased. The LoT directly reduces the demand for new goods — particularly single-use or rarely-used items.
+### Reducing consumption
 
-**Extending useful life**
-Items in the library are maintained and kept in good repair, extending their useful life well beyond what a privately owned item might achieve. The library also creates a natural channel for quality second-hand donations.
+Every item borrowed is a potential item not purchased. The LoT directly reduces the demand for new goods — particularly
+single-use or rarely-used items.
 
-**Supporting repair over replace**
-By providing repair tools and connecting people with the skills to use them, the LoT actively supports a repair culture — one of the most effective ways to reduce waste.
+### Extending useful life
 
-**Circular economy alignment**
-The LoT is a practical embodiment of circular economy principles: keep resources in use for as long as possible, extract maximum value, then recover and regenerate materials at end of life.
+Items in the library are maintained and kept in good repair, extending their useful life well beyond what a privately
+owned item might achieve. The library also creates a natural channel for quality second-hand donations.
 
-**Climate relevance**
-The e-cargo bike, thermal imaging cameras, and other sustainability-focused items in the inventory directly support residents in making their homes and lives more energy-efficient.
+### Supporting repair over replace
+
+By providing repair tools and connecting people with the skills to use them, the LoT actively supports a repair
+culture — one of the most effective ways to reduce waste.
+
+### Circular economy alignment
+
+The LoT is a practical embodiment of circular economy principles: keep resources in use for as long as possible, extract
+maximum value, then recover and regenerate materials at end of life.
+
+### Climate relevance
+
+The e-cargo bike, thermal imaging cameras, and other sustainability-focused items in the inventory directly support
+residents in making their homes and lives more energy-efficient.
 
 ---
 
 ## The Economic Case
 
-**Saving residents money**
-A family borrowing a sander, a tent, and a pressure washer over the course of a year could save hundreds of dollars compared to hiring or buying. The LoT makes those savings available to anyone.
+### Saving residents money
 
-**Low-cost service model**
-Because the LoT is volunteer-operated (probably), the cost of delivering the service is a fraction of what a commercial equivalent would cost. Grant funding goes a long way. The LoT would operate on a koha model to lower barriers to entry, either per-item or an annual membership model.
+A family borrowing a sander, a tent, and a pressure washer over the course of a year could save hundreds of dollars
+compared to hiring or buying. The LoT makes those savings available to anyone.
 
-**Supporting local resilience**
-Community services that reduce financial pressure on households — particularly lower-income households — contribute to broader economic resilience in the region.
+### Low-cost service model
 
----
+Because the LoT is volunteer-operated (probably), the cost of delivering the service is a fraction of what a commercial
+equivalent would cost. Grant funding goes a long way. The LoT would operate on a koha model to lower barriers to entry,
+either per-item or an annual membership model.
+
+### Supporting local resilience
+
+Community services that reduce financial pressure on households — particularly lower-income households — contribute to
+broader economic resilience in the region.
+
+
 
 ## Alignment with Funder Priorities
 
-| Funder | Relevant priorities |
-|---|---|
-| **Nelson City Council** | Community wellbeing, waste minimisation, sustainability, community empowerment |
-| **Rātā Foundation** | "Connect" (resilient communities), "Sustain" (environmental sustainability), "Participate" (removing barriers to access); covers Nelson/Tasman region |
-| **Top of the South Community Foundation** | Environment fund, community wellbeing, equity — covers Nelson, Tasman, and Marlborough |
-| **Pub Charity / Lion Foundation** | Community benefit, recreation, wellbeing |
-| **Local businesses (Bunnings, Mitre10)** | Community goodwill, brand alignment with DIY/home improvement, staff engagement, drives materials sales |
+| Funder                                    | Relevant priorities                                                                                                                                   |
+|-------------------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------|
+| **Nelson City Council**                   | Community wellbeing, waste minimisation, sustainability, community empowerment                                                                        |
+| **Rātā Foundation**                       | "Connect" (resilient communities), "Sustain" (environmental sustainability), "Participate" (removing barriers to access); covers Nelson/Tasman region |
+| **Top of the South Community Foundation** | Environment fund, community wellbeing, equity — covers Nelson, Tasman, and Marlborough                                                                |
+| **Pub Charity / Lion Foundation**         | Community benefit, recreation, wellbeing                                                                                                              |
+| **Local businesses (Bunnings, Mitre10)**  | Community goodwill, brand alignment with DIY/home improvement, staff engagement, drives materials sales                                               |
 
----
+
 
 ## Proof of Concept
 
-This model is not new or untested. Libraries of Things and tool libraries operate successfully across New Zealand and internationally. See [[Case-Studies]] for detailed examples from Auckland, Hamilton, London, and Sweden.
+This model is not new or untested. Libraries of Things and tool libraries operate successfully across New Zealand and
+internationally. See [[Case-Studies]] for detailed examples from Auckland, Hamilton, London, and Sweden.
 
 ---
 
@@ -70,9 +98,11 @@ This model is not new or untested. Libraries of Things and tool libraries operat
 
 At this stage, we are seeking:
 
-1. **A small feasibility / planning grant** to validate the concept, engage the community, and establish the legal and governance structure
+1. **A small feasibility / planning grant** to validate the concept, engage the community, and establish the legal and
+   governance structure
 2. **Letters of support** from community organisations and council bodies
 3. **In-kind support** — space, professional services, equipment donations
 
-Larger establishment funding will be sought once the steering group is in place and the concept is validated. See [[Funding-Strategy]] and [[Grant-Opportunities]] for more detail.
+Larger establishment funding will be sought once the steering group is in place and the concept is validated.
+See [[Funding-Strategy]] and [[Grant-Opportunities]] for more detail.
 
