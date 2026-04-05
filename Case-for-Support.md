@@ -53,7 +53,6 @@ maximum value, then recover and regenerate materials at end of life.
 The e-cargo bike, thermal imaging cameras, and other sustainability-focused items in the inventory directly support
 residents in making their homes and lives more energy-efficient.
 
----
 
 ## The Economic Case
 
@@ -92,7 +91,7 @@ broader economic resilience in the region.
 This model is not new or untested. Libraries of Things and tool libraries operate successfully across New Zealand and
 internationally. See [[Case-Studies]] for detailed examples from Auckland, Hamilton, London, and Sweden.
 
----
+
 
 ## What We're Asking For
 
