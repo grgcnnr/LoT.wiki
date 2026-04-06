@@ -1,12 +1,14 @@
 This page sets out the overall approach to funding the Library of Things — a mix of grants, sponsorship, donations, and earned revenue. The goal is a diverse funding base with no single dependency.
 
----
 
 ## Funding Phases
 
-The LoT has two distinct funding needs:
+The LoT has three distinct funding needs:
 
-### Phase 1 — Establishment
+### Phase 1 — Feasibility 
+A small one-off grant to more fully explore and research other LoT that are currently in operation, gather legal advice and set up any legal/financial entities required.
+
+### Phase 2 — Establishment
 One-off capital funding to get the library off the ground.
 
 This includes:
@@ -20,7 +22,7 @@ This includes:
 **Primary source:** Grants (NCC/TDC, community trusts)
 **Secondary source:** Item donations from the community and businesses
 
-### Phase 2 — Ongoing Operations
+### Phase 3 — Ongoing Operations
 Annual operating costs to keep the library running.
 
 This includes:
