@@ -13,12 +13,10 @@
 * [[Funding-Strategy]]
 * [[Grant-Opportunities]]
 * [[Sponsorship-and-Donations]]
-* [[Budget-Overview]]
 * [[Revenue-Model]]
 
 **Planning & Next Steps**
 * [[SWOT-Analysis]]
-* [[Action-Plan]]
 * [[Steering-Group]]
 
 ---
