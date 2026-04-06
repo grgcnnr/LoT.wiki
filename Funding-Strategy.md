@@ -51,9 +51,6 @@ The LoT will not rely on a single source of funding. The target mix is:
 | Membership / borrowing fees | — | Growing |
 | In-kind support (space, services) | Primary | Ongoing |
 
-See [[Grant-Opportunities]], [[Sponsorship-and-Donations]], and [[Revenue-Model]] for detail on each source.
-
----
 
 ## Sequencing
 
@@ -67,26 +64,6 @@ The recommended funding sequence is:
 
 4. **Ongoing funding strategy (Year 1+)** — Develop a sustainable mix of earned revenue, ongoing grants, and sponsorship.
 
----
-
-## Key Funding Principles
-
-**No single dependency**
-Never rely on one funder for more than ~40% of operating costs. Diversification protects the LoT from a funding change at any single source.
-
-**Build relationships before applying**
-The most successful grant applications come from organisations that have already built a relationship with the funder. Engage with NCC, community trusts, and potential sponsors before submitting formal applications.
-
-**Charitable status opens doors**
-Most community trusts require Charities Commission registration. Getting this in place (or operating under an umbrella charity) is a prerequisite for the most significant funding. See [[Legal-Structure-Options]].
-
-**Tell the story**
-Funders respond to clear, compelling narratives about community impact. The [[Case-for-Support]] and [[Case-Studies]] pages are the foundation of every funding application.
-
-**In-kind is real funding**
-Free or subsidised space, volunteer labour, donated items, and pro bono professional services all reduce what needs to be funded by cash grants. Quantify and acknowledge in-kind contributions in all financial reporting.
-
----
 
 ## What Funders Need to See
 
