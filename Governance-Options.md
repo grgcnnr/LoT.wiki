@@ -1,4 +1,4 @@
-This page outlines how the Library of Things could be governed and managed day-to-day. Governance structures will depend partly on the legal structure chosen (see [[Legal-Structure-Options]]), but the core model — a steering committee overseeing a volunteer operation with a Librarian — applies across all options.
+This page outlines how the Library of Things could be governed and managed day-to-day. Governance structures will depend partly on the legal structure chosen, but the core model — a steering committee overseeing a volunteer operation with a Librarian — applies across all options.
 
 **Nothing is decided yet.** This page presents options and considerations for the steering group to discuss.
 
