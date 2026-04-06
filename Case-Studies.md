@@ -27,8 +27,7 @@ in a NZ context.
 ### Hamilton City Libraries — Library of Things (He Kohikohinga Taonga Collection)
 
 **Location:** Hamilton, NZ
-**Website:
-** [hamiltonlibraries.co.nz](https://hamiltonlibraries.co.nz/collections/library-of-things-he-kohikohinga-taonga-collection)
+**Website:** [hamiltonlibraries.co.nz](https://hamiltonlibraries.co.nz/collections/library-of-things-he-kohikohinga-taonga-collection)
 
 **Org structure:** Operated by Hamilton City Libraries (a council service) — not an independent community organisation.
 
