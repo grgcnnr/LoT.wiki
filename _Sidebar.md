@@ -17,7 +17,4 @@
 
 **Planning & Next Steps**
 * [[SWOT-Analysis]]
-* [[Steering-Group]]
 
----
-*This is a living document. Content is subject to change.*
