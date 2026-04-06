@@ -18,7 +18,6 @@ This page documents the grant landscape for the Library of Things — giving the
 
 **Action:** Apply for small grants round. See [[Action-Plan]].
 
----
 
 ### NCC In-Kind Support
 Beyond cash grants, NCC may be able to provide:
@@ -26,20 +25,6 @@ Beyond cash grants, NCC may be able to provide:
 - A letter of support for other grant applications
 - Promotional support via council communications channels
 
----
-
-## Tasman District Council
-
-**Funder:** Tasman District Council
-**Programme:** TDC community grants and community development funding
-**Typical amount:** To be researched
-**Eligibility:** Community organisations serving Tasman residents
-
-**Fit:** Good — if the LoT serves the broader Nelson Tasman region (not just Nelson City), TDC funding becomes relevant. Worth exploring if a regional model is the intent.
-
-**Notes:** Research required — contact TDC community development team.
-
----
 
 ## Rātā Foundation
 
@@ -47,7 +32,7 @@ Beyond cash grants, NCC may be able to provide:
 **Website:** [ratafoundation.org.nz](https://ratafoundation.org.nz)
 **Typical amount:** Small grants up to $20,000; larger grants also available
 **Eligibility:** Not-for-profit organisations delivering benefit in the Nelson, Tasman, Marlborough, and Canterbury regions
-**Application timing:** Check Rātā Foundation website for current rounds; freephone 0508 266 878
+
 
 **Fit:** Very strong — Rātā Foundation's funding priorities map directly onto the LoT's purpose:
 - **Connect** — building resilient communities and reducing isolation
@@ -61,7 +46,6 @@ The Nelson/Tasman region is explicitly within their funding area. The LoT's sust
 
 **Notes:** Rātā is one of the larger regional funders and should be a priority for the establishment funding application once the legal structure is in place. Consider applying via the small grants stream first ($20,000 or less) to establish a relationship.
 
----
 
 ## Top of the South Community Foundation
 
@@ -75,11 +59,8 @@ The Nelson/Tasman region is explicitly within their funding area. The LoT's sust
 - **Environment Fund** — annual grants supporting environmental purposes; aligns with the LoT's sustainability and circular economy focus
 - **General community grants** — supports organisations making a positive difference in the Top of the South region
 
-**Requirement:** Charitable or community organisation status. See [[Legal-Structure-Options]].
+**Requirement:** Charitable or community organisation status. 
 
-**Notes:** The Foundation explicitly covers the Nelson Tasman region. Worth an introductory conversation before applying formally.
-
----
 
 ## Pub Charity
 
@@ -93,7 +74,6 @@ The Nelson/Tasman region is explicitly within their funding area. The LoT's sust
 
 **Requirement:** Charitable status required.
 
----
 
 ## Lion Foundation
 
@@ -107,7 +87,7 @@ The Nelson/Tasman region is explicitly within their funding area. The LoT's sust
 
 **Requirement:** Charitable status required.
 
----
+
 
 ## Other Sources to Research
 
