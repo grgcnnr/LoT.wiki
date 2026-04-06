@@ -16,7 +16,6 @@ This page documents the grant landscape for the Library of Things — giving the
 
 **Notes:** A letter of support from NCC Library (given the potential space/partnership angle) would strengthen any application. Explore whether the new library/civic centre hub development creates an opportunity.
 
-**Action:** Apply for small grants round. See [[Action-Plan]].
 
 
 ### NCC In-Kind Support
