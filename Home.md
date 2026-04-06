@@ -19,7 +19,7 @@ membership & borrowing fees, and community donations.
 
 The LoT addresses several key needs in the Nelson Tasman community and aligns with local government priorities:
 
-### Affordability, Access, and Autonomy
+### 🔑 Affordability, Access, and Autonomy
 
 LoTs make expensive tools and equipment accessible to everyone, regardless of income.
 This promotes equity and empowers people to do things themselves.
@@ -32,7 +32,7 @@ workshops, sewing bees, and skill-sharing events.
 The library model also fosters a sense of ownership and autonomy — you can borrow what you need, when you need it,
 without the burden of ownership.
 
-### Environmental Sustainability
+### ♻️ Environmental Sustainability
 
 From a sustainability perspective, the LoT promotes a circular economy and reduces waste by encouraging sharing and
 reuse.
@@ -43,7 +43,7 @@ quality item. This reduces consumption and waste, and promotes a culture of repa
 LoT's also provide a place where quality second-hand items can be donated, repaired, and reused — keeping them out of
 landfill and in circulation.
 
-### Community Building and Resilience
+### 🤝 Community Building and Resilience
 
 A library of any sort is a community hub and a LoT is no exception — a place where people come together, share
 resources, and connect with each other. As important as the items themselves is people being validated and encouraged
