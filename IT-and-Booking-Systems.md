@@ -28,6 +28,8 @@ In an ideal world, it would also handle payment of fees deposits and self-servic
 MyTurn is a commercial SaaS platform purpose-built for lending libraries and sharing organisations. It is used by tool
 libraries and libraries of things across the US and internationally.
 
+* Auckland library of tools uses myturn
+
 **Key features:**
 
 - Member-facing catalogue and booking system
