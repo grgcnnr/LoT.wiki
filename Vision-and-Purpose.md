@@ -37,6 +37,8 @@ Success for this project is an established lending library in a long-term secure
 
 The library recieves a constant stream of high-quality second hand donations from supporters, has constructive relationships with local retailers, and is able to source the skills required for basic maintenance from volunteers and partner orgs. Specialist repairs like blade sharpening, servicing complex machines and electronics work will need to be negotiated with professional services - with a reduced rate or in-kind donation of time.
 
+People who use the Lot come away feeling empowered to do more things for themselves and with a feeling of being part of a real and diverse community. They have more money in their pockets and less junk in their cupboards and rubbish bins.
+
 
 ## Our Values
 
