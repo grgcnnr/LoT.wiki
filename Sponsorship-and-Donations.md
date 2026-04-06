@@ -19,7 +19,7 @@ A common question is whether a tool library competes with retailers. The evidenc
 - People who borrow a tool and discover they use it regularly are more likely to buy their own
 - The LoT introduces people to tools and equipment they didn't know existed — and creates new customers
 - The LoT allows people to "try before they buy" and gives them the skills and confidence with the items making them more likely to purchase when ready
-- Most LoT members are not the kind of customer who would have bought the item anyway — they're people who needed it once or twice and wouldn't have purchased it
+
 
 
 ### Target Sponsors
@@ -29,7 +29,6 @@ A common question is whether a tool library competes with retailers. The evidenc
 | **Bunnings Warehouse** | Cash sponsorship, item donations, in-kind support, DIY workshops | Visit to discuss partnership pending |
 | **Mitre10** | Cash sponsorship, item donations, in-kind support, DIY workshops | Visit to discuss partnership pending |
 | **Local trade businesses** | Item donations, sponsorship, Public sessions on how to basic tasks to build brand awareness | Electricians, plumbers, builders with surplus equipment |
-| **Property management companies** | Item donations (surplus tools), promotion to tenants | Tenants are a key LoT demographic |
 | **Local service clubs** | Cash sponsorship, volunteer hours | Rotary, Lions, etc. |
 
 ### Sponsorship Benefits to Offer
@@ -42,15 +41,6 @@ A sponsorship package could include:
 - **First mover status** — early sponsors get recognition as founding supporters
 - **Community PR** — press release opportunities, social media tagging
 
-### Developing a Sponsorship Proposal
-
-A one-page sponsorship proposal should be developed once the steering group is formed. It should include:
-- What the LoT is and who it serves
-- The community impact case
-- Specific sponsorship tiers (e.g. Gold, Silver, Bronze) with clear benefits at each level
-- Contact details
-
----
 
 ## Item Donations
 
@@ -61,7 +51,8 @@ Items in the Library of Things will come from a mix of purchased goods (funded b
 Once the library is ready to receive items, a community appeal for quality second-hand tools and equipment will be a key source of inventory. This should be:
 - Promoted through social media, local community groups, and council channels
 - Targeted at specific categories where there is high demand (e.g. power tools, camping gear)
-- Clear about what is and isn't accepted (see Item Acceptance Policy below)
+- Clear about what is and isn't accepted (TBD: Where is the biggest need? What should we stock first?)
+
 
 ### Business Donations
 
@@ -79,28 +70,7 @@ Not all donated items will be suitable for the library. Before any item is added
 - **Functionality** — the item should work as intended
 - **Completeness** — all parts, accessories, and instructions should be present where applicable
 - **Condition** — items should be clean and in reasonable condition
+- **Market fit** - the LoT will have limited storage space, so what is accepted will have to be prioritised based on community need (research needed)
 
-A formal item acceptance policy needs to be developed by the steering group. Menzshed volunteers may be able to assist with testing and minor repairs of donated items.
-
-### Tax Receipts for Donations
-
-If the LoT obtains charitable status, cash and item donations may be eligible for tax receipts, making donations more attractive to businesses and individuals. See [[Legal-Structure-Options]].
-
----
-
-## In-Kind Support
-
-In-kind contributions are real funding — they reduce what needs to be covered by cash.
-
-| Type of in-kind support | Potential sources |
-|---|---|
-| **Space** (free or subsidised) | NCC library, Make/Shift Spaces (Anne Rush), partner organisations |
-| **Legal advice** | Community law centres, pro bono from law firms |
-| **Accounting** | Volunteer accountants, pro bono from accounting firms |
-| **IT support** | Tech volunteers, student projects |
-| **Marketing and design** | Design students, community volunteers |
-| **Shelving and fit-out** | Donated materials, Menzshed fabrication |
-| **Volunteer labour** | Menzshed, community groups, students |
-
-In-kind contributions should be documented and valued in financial reporting — funders and the Charities Commission need to see them.
+A formal item acceptance policy needs to be developed by the steering group. Partner organisations such as Menzshed may be able to assist with testing and minor repairs of donated items.
 
