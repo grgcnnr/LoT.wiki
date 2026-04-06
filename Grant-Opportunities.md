@@ -42,7 +42,7 @@ Beyond cash grants, NCC may be able to provide:
 
 The Nelson/Tasman region is explicitly within their funding area. The LoT's sustainability, equity, and community connection focus aligns well across multiple Rātā priorities.
 
-**Requirement:** Must be a not-for-profit organisation — charitable registration or incorporation needed. See [[Legal-Structure-Options]].
+**Requirement:** Must be a not-for-profit organisation — charitable registration or incorporation needed.
 
 **Notes:** Rātā is one of the larger regional funders and should be a priority for the establishment funding application once the legal structure is in place. Consider applying via the small grants stream first ($20,000 or less) to establish a relationship.
 
