@@ -4,7 +4,7 @@ that this model is proven and replicable.
 
 > **Note:** This page will be expanded as more research is gathered. Contributions welcome.
 
----
+
 
 ## New Zealand
 
