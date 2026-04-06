@@ -85,6 +85,4 @@ Suitable space in Nelson city centre may be expensive or hard to find. This is o
 **Grant dependency**
 If the LoT does not develop meaningful earned revenue over time, it remains vulnerable to changes in the grant funding environment. See [[Revenue-Model]] for options.
 
-**Slow to launch**
-Delay in forming the steering group, securing funding, or finding space could mean the project loses momentum. Maintaining energy and keeping potential volunteers engaged during a long setup period is a risk.
 
