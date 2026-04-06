@@ -32,6 +32,11 @@ The Library of Things is _primarily_ for Nelson Tasman residents, visitors to th
 - Anyone who wants to borrow before they buy
 - Visitors the the region who would like to kayak to Haulashore island or bike the Maitai river trails
 
+## Definition of success
+Success for this project is an established lending library in a long-term secured location that is an accessible distance from the town center. The library has an enthusiastic and engaged volunteer base and is well utilized by the public. The library is able to generate 40% (is this too much?) of its required cash flow from membership and borrowing koha, with he rest secured by stable, long-term grants.
+
+The library recieves a constant stream of high-quality second hand donations from supporters, has constructive relationships with local retailers, and is able to source the skills required for basic maintenance from volunteers and partner orgs. Specialist repairs like blade sharpening, servicing complex machines and electronics work will need to be negotiated with professional services - with a reduced rate or in-kind donation of time.
+
 
 ## Our Values
 
