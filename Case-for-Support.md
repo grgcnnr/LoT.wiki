@@ -6,25 +6,27 @@ bodies we're approaching.
 
 ### Access regardless of income
 
-Quality tools and equipment should not be the preserve of those who can afford to buy them. The LoT makes practical
+Quality tools and equipment should not be the preserve of those who can afford to buy, or hire them at retail rates. The LoT makes practical
 resources accessible to all Nelson Tasman residents — whether you're a renter without storage space, a young family on a
-budget, or a pensioner who needs a hand with a repair project.
+budget, a community group hosting a larger-than-usual event, or a punter who needs a hand with a repair project.
 
 ### Community connection
 
 The library is more than a storage facility. It becomes a place where people meet, share knowledge, and help each other.
 Volunteer-run organisations like this strengthen the social fabric of communities in ways that go beyond the direct
-service they provide.
+service they provide. The LoT is a venue where those with valuable life-skills can share them, and others can learn.
 
 ### Building capability
 
-When people have access to the right tools, they can fix things, build things, and take on projects they'd otherwise pay
-for or abandon. This builds practical skills and confidence across the community.
+When people have access to the right tools, and knowledge about how nest to use them, they can fix things,
+build things, and take on projects they'd otherwise pay for or abandon. 
+
+This builds practical skills and confidence across the community, and increases resilience to economic and environmental distress.
 
 ### Volunteering opportunities
 
 The LoT will create meaningful volunteering roles for people of all ages and backgrounds — from front-of-house to
-inventory management to minor repairs and maintenance.
+inventory management to minor repairs and maintenance. Similar to Bike Hub, The LoT will rely on both volunteers who enjoy interacting with the general public and solving their needs, as well as creating a social space for those who prefer to work behind the scenes stocking and repairing items.
 
 ## The Environmental Case
 
@@ -35,8 +37,7 @@ single-use or rarely-used items.
 
 ### Extending useful life
 
-Items in the library are maintained and kept in good repair, extending their useful life well beyond what a privately
-owned item might achieve. The library also creates a natural channel for quality second-hand donations.
+Items in the library are commercial quality, and well-maintained & kept in good repair, extending their useful life well beyond what a privately owned item might achieve. The library also creates a natural channel for quality second-hand donations and may even be able to donate surplus items to people in need.
 
 ### Supporting repair over replace
 
@@ -73,7 +74,6 @@ Community services that reduce financial pressure on households — particularly
 broader economic resilience in the region.
 
 
-
 ## Alignment with Funder Priorities
 
 | Funder                                    | Relevant priorities                                                                                                                                   |
@@ -102,6 +102,4 @@ At this stage, we are seeking:
 2. **Letters of support** from community organisations and council bodies
 3. **In-kind support** — space, professional services, equipment donations
 
-Larger establishment funding will be sought once the steering group is in place and the concept is validated.
-See [[Funding-Strategy]] and [[Grant-Opportunities]] for more detail.
 
