@@ -1,22 +1,20 @@
-This page presents the options for self-generated revenue — membership fees, borrowing fees, or a hybrid. These are presented as options for the steering group to consider, not fixed policy. The right model depends on the LoT's values, its target audience, and the funding environment.
+This page presents some of the options for self-generated revenue — membership fees, borrowing fees (koha), or a hybrid. These are presented as options for the steering group to consider, not fixed policy. 
 
----
 
-## Why This Decision Matters
-
-The revenue model affects:
+## The revenue model affects:
 - **Accessibility** — fees can create a barrier for lower-income residents, which runs counter to the LoT's core purpose
 - **Sustainability** — some earned revenue reduces dependence on grant funding over time
 - **Administration** — more complex fee structures require more admin and a more capable booking system
 - **Member behaviour** — different models create different incentives (e.g. annual members are more invested in the organisation; pay-per-use members are more transactional)
 
----
 
-## Option A — Free to Borrow
+## 1. Free to Borrow
 
 The library is free for all residents to use, with no membership fee or borrowing fee.
 
-**How it works:** Anyone can register as a member (free) and borrow items at no cost. Funding comes entirely from grants, sponsorship, and donations.
+Anyone can register as a member (free) and borrow items at no cost. 
+Funding comes entirely from grants, sponsorship, and donations.
+A bond may be charged for larger items.
 
 **Pros:**
 - Maximum accessibility — no financial barrier whatsoever
@@ -30,11 +28,8 @@ The library is free for all residents to use, with no membership fee or borrowin
 - Harder to demonstrate financial sustainability to funders over time
 - Cannot reduce grant dependency over time
 
-**Best for:** An organisation that is confident of strong ongoing grant funding and prioritises maximum accessibility above all else.
 
----
-
-## Option B — Annual Membership Fee
+## 2. Annual Membership Fee
 
 Members pay a small annual fee to access the library. Borrowing is then free (or very low cost) for members.
 
@@ -53,15 +48,12 @@ Members pay a small annual fee to access the library. Borrowing is then free (or
 
 **Typical fee range (based on similar NZ/international organisations):** $20 – $60 per year for individuals; family memberships may also be offered. Concession rates for community services card holders.
 
-**Best for:** Most similar organisations use this model — it balances accessibility with sustainability and is well-understood by members and funders.
 
----
+## 3. Pay-Per-Borrow
 
-## Option C — Pay-Per-Borrow
+Members register for free and pay a small fee each time they borrow an item.
 
-Members register for free (or a small registration fee) and pay a small fee each time they borrow an item.
-
-**How it works:** Register as a member (free or minimal one-off fee). Each loan costs a small amount — either a flat rate or varying by item.
+Each loan costs a small amount — either a flat rate or varying by item.
 
 **Pros:**
 - Most accessible for infrequent users — only pay when you use it
@@ -78,11 +70,16 @@ Members register for free (or a small registration fee) and pay a small fee each
 
 ---
 
-## Option D — Hybrid (Membership + Item Fees)
+## 4. Hybrid (Membership + Item Fees + Labor in kind)
 
-Members pay a small annual fee and get a set number of free borrows, then pay per additional borrow or for premium items.
+This is the model used by the Nelson community toy library.
 
-**How it works:** Annual membership of $20–$40 includes, say, 10 free borrows per year. Additional borrows cost a small fee. High-value or specialist items may carry a small fee regardless.
+Members either:
+- Pay an annual fee and can borrow at a reduced rate or free.
+- Sign up for a free membership, are asked for a larger koha per item
+- Borrowers can subsidise their membership/borrowing cost by committing to a certain amount of volunteer hours 
+
+High-value or specialist items may carry an additional bond regardless.
 
 **Pros:**
 - Balances accessibility (low membership cost) with sustainability (some per-use revenue)
@@ -91,34 +88,5 @@ Members pay a small annual fee and get a set number of free borrows, then pay pe
 
 **Cons:**
 - Most complex model to communicate and administer
-- Members need to track their "free borrow" usage
-
-**Best for:** Organisations with a good IT system that want to maximise revenue while keeping the basic membership accessible.
-
----
-
-## Comparison
-
-| | Free | Membership fee | Pay-per-borrow | Hybrid |
-|---|---|---|---|---|
-| **Accessibility** | Highest | Good | Moderate | Good |
-| **Earned revenue** | None | Moderate | Variable | Good |
-| **Admin complexity** | Low | Low | High | Medium |
-| **Grant dependency** | High | Moderate | Moderate | Moderate |
-| **Member engagement** | Lower | Higher | Lower | Higher |
-| **Used by similar orgs** | Some | Most | Some | Some |
-
----
-
-## Recommendation for Discussion
-
-> **This is a suggestion for steering group discussion, not a decision.**
-
-A **low annual membership fee** (Option B) with **concession rates** for community services card holders is the model used by most similar NZ and international organisations. It is:
-- Accessible (a low annual fee is not a significant barrier)
-- Simple to administer
-- Generates modest earned revenue
-- Creates community ownership
-
-A concession rate (e.g. half price) for community services card holders addresses the equity concern without removing fees entirely.
+- Volunteers may be reluctant when it is their turn to contribute.
 
