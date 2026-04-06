@@ -2,7 +2,6 @@ This page documents the grant landscape for the Library of Things — giving the
 
 > **Note:** Grant programmes change regularly. All details should be verified directly with funders before applying. This page will be updated as research progresses.
 
----
 
 ## Nelson City Council
 
@@ -119,15 +118,3 @@ The Nelson/Tasman region is explicitly within their funding area. The LoT's sust
 | **Sustainable Business Network / related trusts** | Sustainability and circular economy focus |
 | **Rotary / Lions clubs** | Local service clubs sometimes fund community projects |
 | **COGS (Creative Communities)** | Less likely to be a fit but worth checking |
-
----
-
-## Grant Application Tips
-
-1. **Establish the legal entity first** — most significant funders require charitable status or incorporation
-2. **Get a letter of support from NCC** early — it adds credibility to every application
-3. **Use the case studies** — funders want to see that the model works elsewhere
-4. **Be specific about impact** — how many households will be served? How many items available? How much money saved by members?
-5. **Show sustainability** — funders don't want to fund something indefinitely; show a path to self-sufficiency via earned revenue
-6. **Don't apply cold** — call or meet with the grants officer before submitting; ask what they're looking for
-
