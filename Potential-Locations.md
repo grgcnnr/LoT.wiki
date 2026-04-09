@@ -50,13 +50,6 @@ Several specific sites have been mentioned:
 - Currently occupied by Kiwi Journeys
 - Likely not available
 
-### Community Art Works (current Space) (Wakatū-linked)
-
-- Expected to become available in the near future
-- Central location and good size
-- Unclear tenure outlook — may be short-term or subject to redevelopment plans
--
-
 ## Option 3 — Co-location with Partner Organisations
 
 Several people have raised the idea of a shared "third space" building that could house multiple complementary
@@ -79,6 +72,10 @@ Organisations mentioned as potential co-tenants:
 - Reciprocal support and resourcing. For example, the LoT could provide tools for NEC workshops, while NEC could provide
   volunteers or shared admin support.
 
+**Cons**
+- More stakeholders in every decision — requires strong governance and communication to manage effectively
+- Potential for mission drift if the LoT becomes too closely tied to another organisation's priorities
+- Larger space required, harder to find and fit out centrally
 
 ##  Considerations for Any Space
 
@@ -89,5 +86,5 @@ Organisations mentioned as potential co-tenants:
 | **Loading access**   | Items need to be brought in and out — ideally ground floor with vehicle access                                            |
 | **Cost**             | Rent is the largest potential operational cost; subsidised or in-kind space significantly changes the funding model       |
 | **Tenure**           | Short-term leases create instability and uncertainty for patrons. A longer-term commitment is preferable once established |
-| **Consent / zoning** | Community use in commercial premises may require consent — Pierre Hammond has offered to advise                           |
+| **Consent / Zoning** | Community use in commercial premises may require consent — Pierre Hammond has offered to advise                           |
 
