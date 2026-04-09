@@ -4,12 +4,10 @@ A growing reference of what other Libraries of Things actually stock, drawn from
 identify which **categories** of items are most represented — a proxy for community demand and operational viability —
 rather than to copy specific items.
 
----
 
 ## Hamilton City Libraries — Library of Things
 
-**Source:
-** [Kotui catalogue](https://ent.kotui.org.nz/client/en_AU/hamilton/search/results?qf=LOCATION%09Shelf+Location%091%3AHN_KIT%09Kits) ·
+**Source:** [Kotui catalogue](https://ent.kotui.org.nz/client/en_AU/hamilton/search/results?qf=LOCATION%09Shelf+Location%091%3AHN_KIT%09Kits) ·
 **Retrieved:** April 2026 · **Total items:** 78
 
 Items marked *Deluxe* in the Hamilton catalogue have premium borrowing conditions: Greater price to borrow and higher
@@ -71,7 +69,7 @@ Magnetic Learning Kit, Ngaa Kupu Ako, Number Line Clock
 
 </details>
 
-### Analysis
+### Key features
 
 - **STEM is dominant** — Coding & Robotics and Science & Astronomy together account for 31% of the collection. Hamilton
   has made these expensive, rarely-owned items a clear priority.
@@ -86,7 +84,6 @@ Magnetic Learning Kit, Ngaa Kupu Ako, Number Line Clock
 - **Small crafts category** — only two items (sewing machine and overlocker), but both are high-value items that would
   be heavily used.
 
----
 
 ## Auckland Library of Tools (ALoT)
 
@@ -94,33 +91,14 @@ Magnetic Learning Kit, Ngaa Kupu Ako, Number Line Clock
 April 2026 · **Total items:** 1,484
 
 > ALoT is specifically a *tool library* — 92.5% of items are classified as "Tools". This is a
-> different model from Hamilton's general Library of Things. The comparison is useful for understanding what
-> a tool-focused LoT looks like at scale, but the scope is narrower.
+> different model from Hamilton's general Library of Things.
 
 The MyTurn catalogue uses two tagging systems. *Categories* are subcategory tags (not mutually exclusive — an item can
 carry multiple tags, and many items carry none). *Types* are the primary classification per item.
 
-### By category tag
+### Category breakdown
 
-Category tags describe what kind of activity an item supports. Around 600 of the 1,484 items carry at least one tag; the
-remainder are general-purpose hand and power tools.
-
-| Category               | Count | Example items                                                                          |
-|------------------------|------:|----------------------------------------------------------------------------------------|
-| Woodwork               |   183 | Routers, table saws, belt sanders, chisels, scroll saw, tenon saws, lathe tools        |
-| Gardening              |   132 | Cordless mowers, hedge trimmers, post hole diggers, loppers, cultivators, pruning saws |
-| Household & cleaning   |   100 | Carpet cleaner, dehumidifier, steam cleaner, blenders, bread maker, sewing machines    |
-| Transport & automotive |    42 | Car jack, engine crane, jump leads, OBD diagnostic, battery charger, bearing puller    |
-| Safety equipment       |    32 | Hard hats, ear muffs, respirators, hi-viz jackets, welding helmet, chainsaw chaps      |
-| Electronics            |    31 | Multimeters, soldering irons, digital calipers, VHS digitiser, cable alarm monitor     |
-| Masonry                |    23 | Brick trowels, cement/concrete chisels, tile cutters, plastering tools                 |
-| Fabric & sewing        |    20 | Sewing machines, overlocker, rotary cutters, braiders, fabric rivet press              |
-| Events & moving        |    18 | Marquees, bunting, folding tables, moving blankets, moving carts, popcorn maker        |
-| Camping & Tramping     |    15 | Camping lanterns, camping pot set, gas stove, inflatable mattresses, petanque set      |
-
-### By item type
-
-Types are the primary classification — each item has exactly one.
+Types are the primary classification in myturn — each item has exactly one.
 
 | Type               | Count | % of total | Notes                                                    |
 |--------------------|------:|:----------:|----------------------------------------------------------|
@@ -134,7 +112,7 @@ Types are the primary classification — each item has exactly one.
 | Other              |    17 |    1.1%    | Vehicles, party items, science, education, medical       |
 | Total              | 1,484 |   100.0%   |                                                          |
 
-### Analysis
+### Key features
 
 - **Tools dominate** — ALoT is a tool library, not a general Library of Things. The breadth of tools is
   extraordinary: from individual 25mm paintbrushes to engine cranes and scaffolding.
@@ -148,21 +126,18 @@ Types are the primary classification — each item has exactly one.
 - **Camping is modest** — only 15 items tagged Camping & Tramping, despite Auckland's outdoor culture. This may reflect
   a deliberate tool-library scope rather than absence of demand.
 
-In summary, ALoT is focussed on practical items ratere than recreational or educational items. The collection is
-utilitarian, with a clear emphasis on tools for home improvement and gardening. This contrasts with Hamilton's more
-diverse, family-friendly collection that includes many STEM and play items.
+ALoT is focussed on practical items more than recreational or educational items. The collection is
+utilitarian, with a emphasis on tools for home improvement and gardening. 
 
-
----
 
 ## Waiuku Tool Library
 
 **Source:** [MyTurn catalogue](https://wtl.myturn.com/library/inventory/browse) · **Retrieved:** April 2026 · **Total
 items:** 325
 
-A community tool library serving Waiuku (~7,000 people, south Auckland). Impressively large for the size of the town.
+A community tool library serving Waiuku (~7,000 people, south Auckland). 
 
-### By item type
+### Category breakdown
 
 | Type                | Count | % of total |
 |---------------------|------:|:----------:|
@@ -174,7 +149,7 @@ A community tool library serving Waiuku (~7,000 people, south Auckland). Impress
 | Electronics         |     1 |    0.3%    |
 | Total               |   325 |   100.0%   |
 
-### Analysis
+### Key features
 
 - **Heavier equipment than most** — petrol generator, concrete mixer, tile wet saw, and trailer suggest the library
   serves lifestyle block and rural home owners alongside suburban borrowers.
@@ -182,20 +157,10 @@ A community tool library serving Waiuku (~7,000 people, south Auckland). Impress
 
 ## Newtown Tool Library (Wellington)
 
-**Source:** [MyTurn catalogue](https://newtown-tool-library.myturn.com/library/inventory/browse) · **Retrieved:** April
+**Source:**  [MyTurn catalogue](https://newtown-tool-library.myturn.com/library/inventory/browse) · **Retrieved:** April
 2026 · **Total items:** 935
 
 Wellington's largest community tool library, based in Newtown. The most well-categorised library in this comparison.
-
-### By category tag
-
-| Category  | Count | Example items                                                    |
-|-----------|------:|------------------------------------------------------------------|
-| Woodwork  |   106 | Compound mitre saw, router, scroll saw, chisels, planes, lathe   |
-| Gardening |    66 | Brush cutter, hedge trimmer, cultivators, loppers, leaf blower   |
-| Painting  |    42 | Paint rollers, extension poles, spray gun, drop sheets, scrapers |
-| Bike      |    23 | Bike stand, floor pump, rack (towbar), rack (boot), chain tools  |
-| Sewing    |     5 | Sewing machine, overlocker, crochet hooks, eyeletting punch      |
 
 ### By item type
 
@@ -211,7 +176,7 @@ Wellington's largest community tool library, based in Newtown. The most well-cat
 | Vehicles & Trailers |     1 |    0.1%    |
 | Total               |   935 |   100.0%   |
 
-### Analysis
+### Key features
 
 - **Bike tools are a distinct category** (23 items) — not seen at other libraries. Includes bike racks, floor pumps, a
   bike work stand, chain tools, and cassette lockring sets. Reflects Wellington's cycling culture.
@@ -237,10 +202,5 @@ Wellington's largest community tool library, based in Newtown. The most well-cat
   production can succeed without any DIY tools. The two models serve different community needs and could complement
   rather than duplicate each other.
 
-A Nelson Tasman LoT starting from scratch might adopt a hybrid approach: a core of practical tools (woodwork, gardening,
-painting) drawing on the Auckland/Wellington model, combined with some Hamilton-style items (instruments, games,
-camping) to broaden appeal and community value.
-
----
 
 *More libraries will be added here as research continues.*
