@@ -17,4 +17,5 @@
 
 **Planning & Next Steps**
 * [[SWOT-Analysis]]
+* [[Potential-Locations]]
 
