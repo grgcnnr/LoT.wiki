@@ -3,7 +3,10 @@
 * [[Home]]
 * [[Vision-and-Purpose]]
 * [[Case-for-Support]]
+
+**Case studies and comparative analysis** 
 * [[Case-Studies]]
+* [[Library-Catalogs]]
 
 **Organisation & Governance**
 * [[IT-and-Booking-Systems]]

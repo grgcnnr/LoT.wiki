@@ -36,20 +36,30 @@ This includes:
 **Primary sources:** Mix of ongoing grants, business sponsorship, and earned revenue (membership fees / borrowing fees)
 **Goal:** Over time, move towards greater self-sufficiency through earned revenue, reducing dependence on grant funding
 
----
+## Example: Hamilton library of things pricing structure
+
+- $2.50 hire charge for up to two weeks.
+
+- Deluxe Items are $5 for two weeks.
+
+- Holds are available. A reserve charge of $1.50 is applied to hold these items.
+
+Overdue charge 50 cents per day or $1 per day for Deluxe Items, aka Best Sellers.
+
+It should be noted that this is part of the Hamilton public libraries and is taxpayer funded.
 
 ## The Funding Mix
 
 The LoT will not rely on a single source of funding. The target mix is:
 
-| Source | Phase 1 | Phase 2 |
-|---|---|---|
-| Council grants (NCC/TDC) | Primary | Supplementary |
-| Community trusts | Primary | Ongoing |
-| Business sponsorship | Secondary | Ongoing |
-| Item donations | Primary | Ongoing |
-| Membership / borrowing fees | — | Growing |
-| In-kind support (space, services) | Primary | Ongoing |
+| Source                            | Phase 1   | Phase 2       |
+|-----------------------------------|-----------|---------------|
+| Council grants (NCC/TDC)          | Primary   | Supplementary |
+| Community trusts                  | Primary   | Ongoing       |
+| Business sponsorship              | Secondary | Ongoing       |
+| Item donations                    | Primary   | Ongoing       |
+| Membership / borrowing fees       | —         | Growing       |
+| In-kind support (space, services) | Primary   | Ongoing       |
 
 
 ## Sequencing

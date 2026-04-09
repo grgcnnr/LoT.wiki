@@ -38,3 +38,34 @@ More content will be added over time so this list will probably not be exhaustiv
 - The project's core values are **equity/accessibility**, **environmental sustainability**, and **community resilience** — keep these in view when drafting content
 - The LoT is based in Nelson Tasman, New Zealand; use NZ English spelling and refer to local organisations (NCC, TDC, NTCF, NEC, Menzshed) by their established names
 - Koha (a voluntary contribution/payment) is the preferred framing over mandatory fees where possible
+
+
+## Fomatting
+
+### tables
+Tables should be formatted with pipes and dashes, and expanded to be human-readable. For example:
+
+Like this:
+```markdown
+| Source                            | Phase 1   | Phase 2       |
+|-----------------------------------|-----------|---------------|
+| Council grants (NCC/TDC)          | Primary   | Supplementary |
+| Community trusts                  | Primary   | Ongoing       |
+| Business sponsorship              | Secondary | Ongoing       |
+| Item donations                    | Primary   | Ongoing       |
+| Membership / borrowing fees       | —         | Growing       |
+| In-kind support (space, services) | Primary   | Ongoing       |
+```
+
+Not like this:
+```markdown
+| Source | Phase 1 | Phase 2 |
+|---|---|---|
+| Council grants (NCC/TDC) | Primary | Supplementary |
+| Community trusts | Primary | Ongoing |
+| Business sponsorship | Secondary | Ongoing |
+| Item donations | Primary | Ongoing |
+| Membership / borrowing fees | — | Growing |
+| In-kind support (space, services) | Primary | Ongoing |
+
+```
