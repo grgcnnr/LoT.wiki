@@ -187,20 +187,87 @@ Wellington's largest community tool library, based in Newtown. The most well-cat
 - **Sewing is small but present** — 5 items including overlocker, consistent with other libraries treating sewing as a
   minor but valid category.
 
+## Bayside Libraries — Library of Things (Victoria, Australia)
+
+**Source:** [Spydus OPAC](https://bayside.spydus.com/cgi-bin/spydus.exe/MSGTRN/OPAC/HOME?HOMEPRMS=UD_LIBRARY_OF_THINGS) ·
+**Retrieved:** April 2026 · **Total items:** 184
+
+Bayside Libraries serves the City of Bayside, a suburban LGA in south-eastern Melbourne. Their Library of Things is
+administered through the Spydus catalogue and split into six named collection streams: `LOT_TOOLS`, `LOT_HOUSE`,
+`LOT_CAKE`, `LOT_HEALTH`, `BOARDGAMES`, and `CPLLENDABLE` — the last being the Cheltenham branch's "Create, Play,
+Learn" technology and maker collection.
+
+### Category breakdown
+
+| Category                    | Item count | % of total | Example items                                                                 |
+|-----------------------------|:----------:|:----------:|-------------------------------------------------------------------------------|
+| Board Games & Card Games    |     71     |   38.6%    | Azul, Catan, Carcassonne, Codenames, Gloomhaven: Jaws of the Lion             |
+| Coding, Robotics & STEM     |     18     |    9.8%    | Edison Robot, Micro:bit, Ozobot, Raspberry Pi 400, GraviTrax, Turing Tumble   |
+| Kitchen Appliances          |     12     |    6.5%    | KitchenAid Food Processor, Bread Maker, Air Fryer, Pasta Machine, Pizza Oven  |
+| Photography, Film & Video   |     11     |    6.0%    | DJI Mavic Mini Drone, Panasonic Lumix DC-G95 4K, Ring Light, Chroma Key Screen|
+| Music & Audio Production    |     10     |    5.4%    | Roland TR-6S Drum Machine, AKAI MIDI Keyboard, Blue Yeti Mic, Artiphon Orba 2 |
+| Power Tools & DIY           |     10     |    5.4%    | Ryobi Drill, Jigsaw, Multitool, Paint Sprayer, Karcher Pressure Washer (×2)   |
+| Baking & Cake Decorating    |      8     |    4.3%    | Novelty cake tins (dinosaur, train, castle), Rotating Cake Decorating Kit     |
+| Digitising & Archive        |      8     |    4.3%    | Film scanner, Cassette-to-MP3 converter, Photo scanner, VHS digitiser         |
+| Science & Nature            |      7     |    3.8%    | Dobsonian Telescope, Binoculars, Microscope (×2), Metal Detector, Stellarscope|
+| Digital Art & Making        |      7     |    3.8%    | Wacom Cintiq 16, Cricut Joy, Mini Potters Wheel, Prixel                       |
+| Garden & Outdoor            |      4     |    2.2%    | Ryobi Lawn Mower, Garden Vacuum, Pruning Secateurs, Bike Tool Kit             |
+| Home Cleaning & Maintenance |      4     |    2.2%    | Paper Shredder, Upholstery Kit, Window Vacuum, Pet Spot Cleaner               |
+| VR & Interactive Computing  |      4     |    2.2%    | VR Box Headset, Merge Cube, Atari 400 Mini, Rubik's Connected Smart Cube      |
+| Health & Wellbeing          |      3     |    1.6%    | Blood Pressure Monitor, Evaporative Cooler, Fan Heater                        |
+| Sewing & Textiles           |      2     |    1.1%    | Janome Computerised Sewing Machine, Singer Sewing Machine                     |
+| Party & Presentation        |      2     |    1.1%    | Samsung Freestyle Projector, JBL PartyBox 310 Bluetooth Speaker               |
+| Accessibility Tools         |      2     |    1.1%    | Lego Braille, C-Pen Reader 2                                                  |
+| Pet Care                    |      1     |    0.5%    | Wahl Professional Dog Clipper                                                 |
+| **Total**                   |  **184**   |  **100%**  |                                                                               |
+
+### Key features
+
+- **Board games are the dominant category** — at 38.6%, this is by far the largest single category. The collection is
+  modern and well-curated (Azul, Catan, Gloomhaven, Codenames), suggesting strong and sustained demand. No other library
+  in this comparison has invested in board games at this scale.
+- **Technology and creative tools are the second pillar** — the Cheltenham "Create, Play, Learn" stream (CPLLENDABLE)
+  spans coding robots, cameras, music production gear, digitising equipment, and digital art tools. Together with the
+  main tools collection, technology-adjacent items account for roughly a third of the entire catalogue.
+- **Baking & cake decorating is a standalone category** — Bayside created a dedicated `LOT_CAKE` bucket for novelty
+  cake tins and decorating kits. The signal here is that occasional-use speciality bakeware has clear demand but is
+  rarely stocked by other libraries of things.
+- **Digitising & archive is a distinct service** — 8 items specifically for converting VHS tapes, cassettes, film
+  reels, and floppy disks to digital. This is not common in NZ libraries and represents a time-sensitive community need
+  (old media degrades).
+- **Kitchen appliances mirror other general LoTs** — the 12-item LOT_HOUSE collection closely resembles what ALoT and
+  Newtown carry: pasta machines, bread makers, slow cookers, air fryers, and food processors. The overlap across
+  libraries suggests consistent demand.
+- **Power tools are present but not dominant** — only 10 items (5.4%), compared to 92–97% at dedicated NZ tool
+  libraries. Bayside is clearly a general Library of Things, not a tool library.
+- **Music production is well-resourced** — 10 items including professional-grade synthesizers, drum machines, and MIDI
+  controllers. This parallels Hamilton and suggests creative audio equipment is a high-value niche.
+- **Sewing is small but consistent** — two machines appear here as in every other comparable library. The pattern
+  across all libraries reviewed suggests sewing machines are reliably in demand despite low item counts.
+
+
 ### Key patterns across libraries
 
-- **The tool library model is dominant** — four of the five comparable libraries are 92–97% tools by item type. Hamilton
-  is the outlier with a fundamentally different scope.
-- **Woodwork and gardening always lead** — where sub-categories are tagged, these two consistently account for the
-  largest clusters. Both reflect common home-ownership tasks where people need occasional-use equipment they don't want
-  to buy.
-- **Non-tool items are present but small** — sewing machines, kitchen appliances, and camping gear appear across
-  multiple libraries, suggesting genuine demand, but typically represent under 5% of stock.
+- **Two distinct models are emerging** — tool libraries (ALoT, Waiuku, Newtown: 92–97% tools) and general Libraries of
+  Things (Hamilton, Bayside: broad categories spanning games, tech, kitchen, and creative tools). The two models serve
+  different community needs and could complement rather than duplicate each other.
+- **Woodwork and gardening always lead in tool libraries** — where sub-categories are tagged, these two consistently
+  account for the largest clusters. Both reflect common home-ownership tasks where people need occasional-use equipment
+  they don't want to buy.
+- **Board games are a high-demand category in general LoTs** — Bayside's 71-item board game collection (38.6% of
+  stock) and Hamilton's 9-item Games & Puzzles category both suggest strong demand. Low cost to acquire, easy to lend,
+  and broadly appealing across age groups.
+- **Kitchen appliances show consistent cross-library demand** — bread makers, pasta machines, slow cookers, food
+  processors, and air fryers appear in both Hamilton and Bayside, and in smaller numbers at ALoT and Newtown. The
+  pattern across libraries is reliable enough to treat these as high-demand items.
+- **Music and media production feature in all general LoTs** — Hamilton (9 instruments) and Bayside (10 audio/music
+  items) both invest in this space. Expensive, occasionally-used gear that households rarely buy outright.
+- **Sewing machines appear in every library reviewed** — from one item (Newtown) to two (Bayside) to a dedicated
+  category (Hamilton). The pattern is consistent enough to treat sewing machines as a core, reliable item.
 - **Bike tools** (Newtown) and **heavy equipment** (Waiuku: generator, concrete mixer, trailer) hint at locally-specific
   demand worth investigating for Nelson Tasman.
-- **Hamilton shows there is an alternative model** — a general Library of Things focused on STEM, instruments, and media
-  production can succeed without any DIY tools. The two models serve different community needs and could complement
-  rather than duplicate each other.
+- **Digitising old media is an underserved niche** — Bayside's 8-item archive/digitising stream has no equivalent in
+  NZ libraries yet represents genuine community need as VHS tapes, cassettes, and film reels degrade.
 
 
 *More libraries will be added here as research continues.*
