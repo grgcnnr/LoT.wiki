@@ -11,6 +11,7 @@
 **Organisation & Governance**
 * [[IT-and-Booking-Systems]]
 * [[Governance-Options]]
+* [[Steering-Group]]
 
 **Funding**
 * [[Funding-Strategy]]
